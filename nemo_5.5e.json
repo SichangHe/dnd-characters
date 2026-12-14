@@ -22,7 +22,7 @@
    },
    "propCount": 521,
    "computeVersion": "e3190da2",
-   "lastComputedAt": "2026-12-14T17:20:15.170Z",
+   "lastComputedAt": "2026-12-14T21:26:59.768Z",
    "_id": "rKXQHswxHph7zbQ4J"
   }
  ],
@@ -7687,63 +7687,6 @@
    "spaceLeft": -1,
    "totalFilled": 2,
    "_id": "2pZ9mBzeWCK376ger"
-  },
-  {
-   "actionType": "action",
-   "alwaysPrepared": true,
-   "castingTime": "Action",
-   "color": "#9c27b0",
-   "concentration": false,
-   "duration": "Up to 1 hour",
-   "fillSlots": true,
-   "icon": {
-    "name": "fairy-wand",
-    "shape": "M250.53 22.03c-57.055 45.157-80.673 37.81-100.31.22 16.598 61.517 10.408 66.415-44.72 116.594 67.324-35.666 96.206-34.238 130.97 7.187-34.906-53.112-30.954-75.35 14.06-124zm18.407.126l11.688 114.938-99.875 58.094 97.75 21.093c-9.58 8.352-20.214 19.028-31.28 30.095l-.032.03L18.563 472.438v19.438h32.156L273.343 272.5c10.26-10.263 18.902-19.538 25.78-27.75l18.938 87.75 58.094-99.875 114.938 11.688-77.03-86.094 46.655-105.69-105.69 46.657-86.092-77.03zM26.875 55.938c33.765 27.66 35.21 42.767 30.75 87.78 18.975-53.73 27.964-67.297 64.5-82C82.972 71.094 66.21 73 26.875 55.94zm54.75 102.406c24.955 27.012 26.97 43.684 24.25 72.062 14.775-34.45 22.072-45.66 55.625-64.312-34.56 11.183-45.5 10.22-79.875-7.75zm325.594 95c9.27 51.694-4.61 73.708-32.845 106.687 43.3-37.043 57.852-44.284 96.844-38.75-38.597-11.457-47.426-20.624-64-67.936zm-55.658 72.812c-18.705 68.79-45.304 83.944-107.625 70.125 54.126 20.1 56.34 21.07 53.532 85.25 24.757-55.42 46.49-52.217 95.06-37.217-41.775-31.838-45.71-48.97-40.967-118.157zm109.344 55.97c-15.32 17.994-22.932 17.49-43.812 9.343 22.828 18.444 17.596 34.024 10.844 59.405 16.05-19.12 23.516-25.237 50.312-12.688-22.86-21.342-27.13-29.857-17.344-56.062z"
-   },
-   "level": 0,
-   "libraryTags": [
-    "bardCantrip",
-    "sorcererCantrip",
-    "warlockCantrip",
-    "wizardCantrip",
-    "cantrip",
-    "transmutationCantrip",
-    "LoV",
-    "artificerCantrip",
-    "arcaneArcherCantrip"
-   ],
-   "name": "Prestidigitation",
-   "range": "10 feet",
-   "resources": {
-    "itemsConsumed": [],
-    "attributesConsumed": []
-   },
-   "school": "transmutation",
-   "searchable": true,
-   "slotFillerCondition": "showPHB2024",
-   "slotFillerConditionNote": "Requires Player's Handbook (2024) Source",
-   "somatic": true,
-   "summary": {
-    "text": "You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time.\n\n***Sensory Effect.*** You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n\n***Fire Play.*** You instantaneously light or snuff out a candle, a torch, or a small campfire.\n\n***Clean or Soil.*** You instantaneously clean or soil an object no larger than 1 cubic foot.\n\n***Minor Sensation.*** You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n\n***Magic Mark.*** You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n\n***Minor Creation.*** You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.",
-    "value": "You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time.\n\n***Sensory Effect.*** You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n\n***Fire Play.*** You instantaneously light or snuff out a candle, a torch, or a small campfire.\n\n***Clean or Soil.*** You instantaneously clean or soil an object no larger than 1 cubic foot.\n\n***Minor Sensation.*** You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n\n***Magic Mark.*** You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n\n***Minor Creation.*** You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.",
-    "hash": 3256859867788007,
-    "inlineCalculations": []
-   },
-   "tags": [
-    "prestidigitation"
-   ],
-   "target": "singleTarget",
-   "type": "spell",
-   "verbal": true,
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "2pZ9mBzeWCK376ger",
-   "left": 353,
-   "right": 354,
-   "libraryNodeId": "cQb8TunFjwyRqqX7h",
-   "_id": "3i6a97NDHv8fjMHd2"
   },
   {
    "actionType": "action",
@@ -20567,7 +20510,7 @@
    "left": 832,
    "right": 953,
    "libraryNodeId": "MuJkxtvJtbBJuNe6L",
-   "_id": "Ds3Le89gQ7XD6GvvK"
+   "_id": "oErhf7SK8SG5nww62"
   },
   {
    "color": "#ba68c8",
@@ -20624,11 +20567,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Ds3Le89gQ7XD6GvvK",
+   "parentId": "oErhf7SK8SG5nww62",
    "left": 833,
    "right": 890,
    "libraryNodeId": "haXhePuTszJyiinE3",
-   "_id": "Spo4avcxPWRqr8ea3"
+   "_id": "9NoJtpzjp7o3yTvDD"
   },
   {
    "ability": "charisma",
@@ -20709,12 +20652,12 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Spo4avcxPWRqr8ea3",
+   "parentId": "9NoJtpzjp7o3yTvDD",
    "left": 834,
    "right": 875,
    "libraryNodeId": "aNnBNFT7pfRC8WriD",
-   "abilityMod": 5,
-   "_id": "4jkRzncMCX7ip8fcb"
+   "_id": "JaDJ9rgZryGnQjhGY",
+   "abilityMod": 5
   },
   {
    "actionType": "action",
@@ -20826,11 +20769,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "4jkRzncMCX7ip8fcb",
+   "parentId": "JaDJ9rgZryGnQjhGY",
    "left": 835,
    "right": 844,
    "libraryNodeId": "abADqxHqSQ9qpSvce",
-   "_id": "4ZmBFnxXZBpfXKk3M"
+   "_id": "7M9PQsyjhkWfAyhSJ"
   },
   {
    "dc": {
@@ -20864,13 +20807,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "4ZmBFnxXZBpfXKk3M",
+   "parentId": "7M9PQsyjhkWfAyhSJ",
    "left": 836,
    "right": 843,
    "libraryNodeId": "n3CxoggWEa3EKERsM",
+   "_id": "9juZfKWAtQrT7o4AL",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "PMSJDYbfoBn2KjDxz"
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -20881,13 +20824,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "PMSJDYbfoBn2KjDxz",
+   "parentId": "9juZfKWAtQrT7o4AL",
    "left": 837,
    "right": 842,
    "libraryNodeId": "ipP8djetsWbXZ9WaL",
+   "_id": "v9ZJ84K3jpodgk5Fx",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "PZMxHjgi7uyXKL4zs"
+   "inactive": true
   },
   {
    "description": {
@@ -20918,13 +20861,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "PZMxHjgi7uyXKL4zs",
+   "parentId": "v9ZJ84K3jpodgk5Fx",
    "left": 838,
    "right": 841,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
+   "_id": "tyNuxTDS69TCSSnHz",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "y6c5STXRfbofQCNPA"
+   "inactive": true
   },
   {
    "calculation": "true",
@@ -20937,13 +20880,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "y6c5STXRfbofQCNPA",
+   "parentId": "tyNuxTDS69TCSSnHz",
    "left": 839,
    "right": 840,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
+   "_id": "F6pd3owjBv92TSwqc",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "gbhij344rQpD4qKhx"
+   "inactive": true
   },
   {
    "actionType": "action",
@@ -20998,11 +20941,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "4jkRzncMCX7ip8fcb",
+   "parentId": "JaDJ9rgZryGnQjhGY",
    "left": 845,
    "right": 874,
    "libraryNodeId": "4FDrphYs6MfWL2Ac4",
-   "_id": "vB4ukLCYoB3vjNMiH"
+   "_id": "d2TCGDnMmgnncguh9"
   },
   {
    "description": {
@@ -21023,13 +20966,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "vB4ukLCYoB3vjNMiH",
+   "parentId": "d2TCGDnMmgnncguh9",
    "left": 846,
    "right": 873,
    "libraryNodeId": "iuBjgYMngzxaiHsNF",
+   "_id": "PJFK8NLK8KjBKTRa3",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "DYHp4jBYwkE85oiDN"
+   "inactive": true
   },
   {
    "attributeType": "resource",
@@ -21061,15 +21004,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "DYHp4jBYwkE85oiDN",
+   "parentId": "PJFK8NLK8KjBKTRa3",
    "left": 847,
    "right": 848,
    "libraryNodeId": "N5aGR83mcS3wyGH9t",
+   "_id": "H3MYioWmNgYXyEhKh",
    "deactivatedByAncestor": true,
    "inactive": true,
    "total": 3,
-   "value": 3,
-   "_id": "3QPxH86MH2d9Cabog"
+   "value": 3
   },
   {
    "actionType": "free",
@@ -21097,13 +21040,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "DYHp4jBYwkE85oiDN",
+   "parentId": "PJFK8NLK8KjBKTRa3",
    "left": 849,
    "right": 872,
    "libraryNodeId": "hxgqj3JBt2MrG6myZ",
+   "_id": "byZLzXyFJ5N8vX8iB",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "2MoFuJ5tm8RFp5N2L"
+   "inactive": true
   },
   {
    "tags": [],
@@ -21112,13 +21055,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "2MoFuJ5tm8RFp5N2L",
+   "parentId": "byZLzXyFJ5N8vX8iB",
    "left": 850,
    "right": 871,
    "libraryNodeId": "EZMqnNK4DSQHGrFpk",
+   "_id": "ByCrNSQvCXtmJwk7A",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "FtuNZpWdPXYBBn2Sp"
+   "inactive": true
   },
   {
    "libraryTags": [],
@@ -21165,13 +21108,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "FtuNZpWdPXYBBn2Sp",
+   "parentId": "ByCrNSQvCXtmJwk7A",
    "left": 851,
    "right": 852,
    "libraryNodeId": "7vPsKNxTpqjbrB5FJ",
+   "_id": "PbWSBGadAGwRe3DSi",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "4ry49c6c7jttYWKau"
+   "inactive": true
   },
   {
    "branchType": "if",
@@ -21208,13 +21151,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "FtuNZpWdPXYBBn2Sp",
+   "parentId": "ByCrNSQvCXtmJwk7A",
    "left": 853,
    "right": 856,
    "libraryNodeId": "dsCM3K7pcJ6696Dxv",
+   "_id": "9mggPmbHqz4Z3oQ85",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "G3ztC7bKenZLrWst3"
+   "inactive": true
   },
   {
    "libraryTags": [],
@@ -21261,13 +21204,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "G3ztC7bKenZLrWst3",
+   "parentId": "9mggPmbHqz4Z3oQ85",
    "left": 854,
    "right": 855,
    "libraryNodeId": "Jvmh7esm9rs33TSxc",
+   "_id": "smtXpMKrBjERaCiRd",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "EhLxCkJHBsytdDTbf"
+   "inactive": true
   },
   {
    "branchType": "if",
@@ -21304,13 +21247,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "FtuNZpWdPXYBBn2Sp",
+   "parentId": "ByCrNSQvCXtmJwk7A",
    "left": 857,
    "right": 860,
    "libraryNodeId": "PFNaGbo7Cu3nzRhqD",
+   "_id": "FG2Kf2YALcjPq3bwJ",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "EEjtvy9PrSAuDHqLh"
+   "inactive": true
   },
   {
    "libraryTags": [],
@@ -21357,13 +21300,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "EEjtvy9PrSAuDHqLh",
+   "parentId": "FG2Kf2YALcjPq3bwJ",
    "left": 858,
    "right": 859,
    "libraryNodeId": "NNGfq52MiyCn2aj6c",
+   "_id": "s4Hj3WWHLRX3giq7u",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "xERnDzhhzmSdTRwKL"
+   "inactive": true
   },
   {
    "branchType": "if",
@@ -21444,13 +21387,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "FtuNZpWdPXYBBn2Sp",
+   "parentId": "ByCrNSQvCXtmJwk7A",
    "left": 861,
    "right": 870,
    "libraryNodeId": "Qxh7szyWPw336zeHn",
+   "_id": "xeoziR8QhGdEtmJt6",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "KZEqNMWhRPrPKFq6Q"
+   "inactive": true
   },
   {
    "name": "Duplicate hit!",
@@ -21460,13 +21403,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "KZEqNMWhRPrPKFq6Q",
+   "parentId": "xeoziR8QhGdEtmJt6",
    "left": 862,
    "right": 863,
    "libraryNodeId": "xi6tr4aZ3T6Pou9ua",
+   "_id": "YLewfvHpKWnjiQKRu",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "dRraH3i2Q6C68zhJJ"
+   "inactive": true
   },
   {
    "amount": {
@@ -21498,13 +21441,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "KZEqNMWhRPrPKFq6Q",
+   "parentId": "xeoziR8QhGdEtmJt6",
    "left": 864,
    "right": 865,
    "libraryNodeId": "tk4skNypnDH67yFby",
+   "_id": "4bKSG8nnsmTGYNrpL",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "K92426AWXZhdmnDvh"
+   "inactive": true
   },
   {
    "branchType": "if",
@@ -21542,13 +21485,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "KZEqNMWhRPrPKFq6Q",
+   "parentId": "xeoziR8QhGdEtmJt6",
    "left": 866,
    "right": 869,
    "libraryNodeId": "Pi72hYmm3LTA9Ayen",
+   "_id": "xg6tdEiz9wrcT2z7E",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "EWDNr3pdg3qWp94Zh"
+   "inactive": true
   },
   {
    "libraryTags": [],
@@ -21561,13 +21504,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "EWDNr3pdg3qWp94Zh",
+   "parentId": "xg6tdEiz9wrcT2z7E",
    "left": 867,
    "right": 868,
    "libraryNodeId": "qarTSL7AfmnA2LZx8",
+   "_id": "vTJeb2i8nkNQgWT73",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "WpYxREWqe9v6vETnf"
+   "inactive": true
   },
   {
    "actionType": "free",
@@ -21659,11 +21602,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Spo4avcxPWRqr8ea3",
+   "parentId": "9NoJtpzjp7o3yTvDD",
    "left": 876,
    "right": 881,
    "libraryNodeId": "o7Stqka9kzeippyXW",
-   "_id": "P8wpJPjxogLm3TP8w"
+   "_id": "JzuFFwTG53mDaFQQE"
   },
   {
    "dc": {
@@ -21713,13 +21656,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "P8wpJPjxogLm3TP8w",
+   "parentId": "JzuFFwTG53mDaFQQE",
    "left": 877,
    "right": 880,
    "libraryNodeId": "i3vHnxjwhJTqBPHXF",
+   "_id": "uzks4XQWKqcwrqeYL",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "Tv4XBQaCb2ZN24mm9"
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -21729,13 +21672,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Tv4XBQaCb2ZN24mm9",
+   "parentId": "uzks4XQWKqcwrqeYL",
    "left": 878,
    "right": 879,
    "libraryNodeId": "nMLuqaAJLf99rN6c7",
+   "_id": "hrkDsTxTfjW7Gncab",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "u27Qw4qBWiKQ76DLb"
+   "inactive": true
   },
   {
    "condition": {
@@ -21772,13 +21715,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Spo4avcxPWRqr8ea3",
+   "parentId": "9NoJtpzjp7o3yTvDD",
    "left": 882,
    "right": 887,
    "libraryNodeId": "87LFnffxZtbcejaMw",
+   "_id": "XRWkjeF6ACsdDetaq",
    "deactivatedBySelf": true,
-   "inactive": true,
-   "_id": "vC7kgkZ2FwrZxX9R2"
+   "inactive": true
   },
   {
    "actionType": "free",
@@ -21805,13 +21748,13 @@
         "value": 1
        },
        "parseError": null,
+       "errors": [],
        "valueNode": {
         "parseType": "constant",
         "valueType": "number",
         "value": 1
        },
-       "value": 1,
-       "errors": []
+       "value": 1
       },
       "available": 5,
       "statName": "Bardic Inspiration"
@@ -21831,14 +21774,14 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "vC7kgkZ2FwrZxX9R2",
+   "parentId": "XRWkjeF6ACsdDetaq",
    "left": 883,
    "right": 886,
    "libraryNodeId": "ijjYX4YaNM3fKWCAq",
+   "_id": "da6QoSpqgE8MdScmR",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "vC7kgkZ2FwrZxX9R2",
-   "inactive": true,
-   "_id": "6meJQExpvHYffYyNj"
+   "deactivatingToggleId": "XRWkjeF6ACsdDetaq",
+   "inactive": true
   },
   {
    "amount": {
@@ -21873,15 +21816,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "6meJQExpvHYffYyNj",
+   "parentId": "da6QoSpqgE8MdScmR",
    "left": 884,
    "right": 885,
    "libraryNodeId": "cwDfvAHWtDBY4koim",
+   "_id": "5Dg8b63jGruHK2ueh",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "vC7kgkZ2FwrZxX9R2",
-   "inactive": true,
-   "_id": "i9JSHuWSdHKfKTxi8"
+   "deactivatingToggleId": "XRWkjeF6ACsdDetaq",
+   "inactive": true
   },
   {
    "attributeType": "resource",
@@ -21913,18 +21856,18 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Spo4avcxPWRqr8ea3",
+   "parentId": "9NoJtpzjp7o3yTvDD",
    "left": 888,
    "right": 889,
    "libraryNodeId": "J22jWeZ3LBjwxDLst",
+   "_id": "xuhCW2GXnT7JZcgHM",
    "definitions": [
     {
-     "_id": "nKfCjqYCW6Z26YywK"
+     "_id": "xuhCW2GXnT7JZcgHM"
     }
    ],
    "total": 1,
-   "value": 1,
-   "_id": "nKfCjqYCW6Z26YywK"
+   "value": 1
   },
   {
    "color": "#ba68c8",
@@ -21999,11 +21942,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Ds3Le89gQ7XD6GvvK",
+   "parentId": "oErhf7SK8SG5nww62",
    "left": 891,
    "right": 900,
    "libraryNodeId": "h9pwvyfrh8zLKJs3t",
-   "_id": "gr8kdBfAJPqQ9YhfL"
+   "_id": "9CdK4bCYaB7BE8Fz7"
   },
   {
    "actionType": "bonus",
@@ -22031,13 +21974,13 @@
         "value": 1
        },
        "parseError": null,
+       "errors": [],
        "valueNode": {
         "parseType": "constant",
         "valueType": "number",
         "value": 1
        },
-       "value": 1,
-       "errors": []
+       "value": 1
       },
       "available": 5,
       "statName": "Bardic Inspiration"
@@ -22108,11 +22051,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "gr8kdBfAJPqQ9YhfL",
+   "parentId": "9CdK4bCYaB7BE8Fz7",
    "left": 892,
    "right": 899,
    "libraryNodeId": "7zmQfavdPadQMYD4y",
-   "_id": "Bvh52mQgM6KJsLmRo"
+   "_id": "uRgWkE9fiQN4BTuhP"
   },
   {
    "name": "Mantle of Inspiration Roll",
@@ -22178,13 +22121,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Bvh52mQgM6KJsLmRo",
+   "parentId": "uRgWkE9fiQN4BTuhP",
    "left": 893,
    "right": 894,
    "libraryNodeId": "ShD9ERKJzGTr2yZby",
+   "_id": "vmzs5mKkdxs2qYp7r",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "3gfktMyqhD2z3czGa"
+   "inactive": true
   },
   {
    "description": {
@@ -22223,13 +22166,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Bvh52mQgM6KJsLmRo",
+   "parentId": "uRgWkE9fiQN4BTuhP",
    "left": 895,
    "right": 898,
    "libraryNodeId": "Hc5SjdChuG9LMD4A4",
+   "_id": "5nPaAmug7o3HQrQMf",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "qtDXK55PZTWXoX8aY"
+   "inactive": true
   },
   {
    "amount": {
@@ -22263,13 +22206,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "qtDXK55PZTWXoX8aY",
+   "parentId": "5nPaAmug7o3HQrQMf",
    "left": 896,
    "right": 897,
    "libraryNodeId": "X4hYGQSGytunQZ4ra",
+   "_id": "FMDRycHKqNAKrxSh2",
    "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "jDohnrRbC4Ch6cuJ7"
+   "inactive": true
   },
   {
    "condition": {
@@ -22310,13 +22253,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Ds3Le89gQ7XD6GvvK",
+   "parentId": "oErhf7SK8SG5nww62",
    "left": 901,
    "right": 936,
    "libraryNodeId": "REW293CENtjQfgYa2",
+   "_id": "eK5pHf76GWBtdP4zc",
    "deactivatedBySelf": true,
-   "inactive": true,
-   "_id": "tWwJ92HrQTQmB5FTo"
+   "inactive": true
   },
   {
    "color": "#ba68c8",
@@ -22334,14 +22277,14 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "tWwJ92HrQTQmB5FTo",
+   "parentId": "eK5pHf76GWBtdP4zc",
    "left": 902,
    "right": 933,
    "libraryNodeId": "pEEYStDZDuD2w46R7",
+   "_id": "Lj4eqQqCSQspTbaNy",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "hL6Afr8Loo3NhKJpC"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "ability": "charisma",
@@ -22422,15 +22365,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "hL6Afr8Loo3NhKJpC",
+   "parentId": "Lj4eqQqCSQspTbaNy",
    "left": 903,
    "right": 932,
    "libraryNodeId": "c9GJio76ihY7pkfGo",
+   "_id": "L9mWpmXoCcpZq25TR",
    "abilityMod": 5,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "AboaXWgvinjAvjCy6"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "actionType": "action",
@@ -22548,15 +22491,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "AboaXWgvinjAvjCy6",
+   "parentId": "L9mWpmXoCcpZq25TR",
    "left": 904,
    "right": 921,
    "libraryNodeId": "32tLtxfWjMFB8opwM",
+   "_id": "AP6HEELqYgvfqcN4t",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
    "inactive": true,
-   "insufficientResources": true,
-   "_id": "kq2cLpA3CPqumeQTE"
+   "insufficientResources": true
   },
   {
    "name": "Mantle of Majesty",
@@ -22569,15 +22512,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "kq2cLpA3CPqumeQTE",
+   "parentId": "AP6HEELqYgvfqcN4t",
    "left": 905,
    "right": 916,
    "libraryNodeId": "pqTdxLuyu49ZqcDuP",
+   "_id": "8ERYE6LGXiAS384cP",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "c3yeCCeNC5BenLa9u"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "fillSlots": false,
@@ -22591,15 +22534,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "c3yeCCeNC5BenLa9u",
+   "parentId": "8ERYE6LGXiAS384cP",
    "left": 906,
    "right": 915,
    "libraryNodeId": "HeaJxGgJBHfB5tfzA",
+   "_id": "QyRdNZ8BdeLoGS47n",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "TEvCL9ZpBDL6XA6Gf"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "ability": "charisma",
@@ -22680,16 +22623,16 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "TEvCL9ZpBDL6XA6Gf",
+   "parentId": "QyRdNZ8BdeLoGS47n",
    "left": 907,
    "right": 914,
    "libraryNodeId": "CsLQ4qhwnMCmDhcqz",
+   "_id": "iXaAcJGbofLsT3EEa",
    "abilityMod": 5,
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "udMCtLquupWfAwnzw"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "actionType": "action",
@@ -22783,15 +22726,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "udMCtLquupWfAwnzw",
+   "parentId": "iXaAcJGbofLsT3EEa",
    "left": 908,
    "right": 913,
    "libraryNodeId": "AgYJ3Qw7xvtXo4zFy",
+   "_id": "YHfs92TSHWDpHTgwo",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "F7PxwLTqHYt4H86Fh"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "dc": {
@@ -22825,15 +22768,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "F7PxwLTqHYt4H86Fh",
+   "parentId": "YHfs92TSHWDpHTgwo",
    "left": 909,
    "right": 912,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
+   "_id": "gEvGPBGtD6YGa4kHG",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "Btc5iWzb6ZmjRPdhP"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -22844,15 +22787,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Btc5iWzb6ZmjRPdhP",
+   "parentId": "gEvGPBGtD6YGa4kHG",
    "left": 910,
    "right": 911,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
+   "_id": "cHivHRoY9JGgRj3jP",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "GQD3qoMztQL7PmpCz"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "dc": {
@@ -22886,15 +22829,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "kq2cLpA3CPqumeQTE",
+   "parentId": "AP6HEELqYgvfqcN4t",
    "left": 917,
    "right": 920,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
+   "_id": "F7e7NrgpyAwZWq3Do",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "2QDrCpMz8SBYnbimj"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -22905,15 +22848,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "2QDrCpMz8SBYnbimj",
+   "parentId": "F7e7NrgpyAwZWq3Do",
    "left": 918,
    "right": 919,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
+   "_id": "jZaLn25T73o5gZJA8",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "9QcfymtSqJXsgnxY5"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "actionType": "action",
@@ -22945,14 +22888,14 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "AboaXWgvinjAvjCy6",
+   "parentId": "L9mWpmXoCcpZq25TR",
    "left": 922,
    "right": 925,
    "libraryNodeId": "SiXSccaBZxEbSbxWH",
+   "_id": "t2eWSnEjWZF7yXWDc",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "6z4JN9BQ5dZcPsHMT"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "amount": {
@@ -22987,15 +22930,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "6z4JN9BQ5dZcPsHMT",
+   "parentId": "t2eWSnEjWZF7yXWDc",
    "left": 923,
    "right": 924,
    "libraryNodeId": "RpBPH7NoC2sE9ECSz",
+   "_id": "CBuWhMY9EDs9voMmY",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "ZvgsNobtQjBDMMtSX"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "actionType": "action",
@@ -23108,14 +23051,14 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "AboaXWgvinjAvjCy6",
+   "parentId": "L9mWpmXoCcpZq25TR",
    "left": 926,
    "right": 931,
    "libraryNodeId": "buaEZcLh5QkbdAmsp",
+   "_id": "ZXYhzG8BYpLXz4nc7",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "xFNp2PZsj8eBmBZRe"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "dc": {
@@ -23149,15 +23092,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "xFNp2PZsj8eBmBZRe",
+   "parentId": "ZXYhzG8BYpLXz4nc7",
    "left": 927,
    "right": 930,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
+   "_id": "cyWut2zF7ZrjaHzBs",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "RwuJtPxEmDM7kqiNz"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -23168,15 +23111,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "RwuJtPxEmDM7kqiNz",
+   "parentId": "cyWut2zF7ZrjaHzBs",
    "left": 928,
    "right": 929,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
+   "_id": "T5sFW9ikP75FucJL8",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
-   "inactive": true,
-   "_id": "TokRYGeXBPahpXFhw"
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
+   "inactive": true
   },
   {
    "attributeType": "resource",
@@ -23208,16 +23151,16 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "tWwJ92HrQTQmB5FTo",
+   "parentId": "eK5pHf76GWBtdP4zc",
    "left": 934,
    "right": 935,
    "libraryNodeId": "G69mT9HitCNq9WemM",
+   "_id": "bKgLwX4PEkYznsc7S",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
+   "deactivatingToggleId": "eK5pHf76GWBtdP4zc",
    "inactive": true,
    "total": 1,
-   "value": 1,
-   "_id": "2yLacLQSRvEFJHKge"
+   "value": 1
   },
   {
    "condition": {
@@ -23258,13 +23201,13 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Ds3Le89gQ7XD6GvvK",
+   "parentId": "oErhf7SK8SG5nww62",
    "left": 937,
    "right": 950,
    "libraryNodeId": "R8K48Ci6HeMsmjGs5",
+   "_id": "JkSQbTyz5WwZXgyXo",
    "deactivatedBySelf": true,
-   "inactive": true,
-   "_id": "kdkGoLJyq4WtYxYLs"
+   "inactive": true
   },
   {
    "color": "#ba68c8",
@@ -23321,14 +23264,14 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "kdkGoLJyq4WtYxYLs",
+   "parentId": "JkSQbTyz5WwZXgyXo",
    "left": 938,
    "right": 949,
    "libraryNodeId": "94Rvoh4cSycRxGNGn",
+   "_id": "Sc8nRpooApxHuGCrA",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
-   "inactive": true,
-   "_id": "KhrMpKAxK6opG8GQK"
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
+   "inactive": true
   },
   {
    "actionType": "bonus",
@@ -23415,15 +23358,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "KhrMpKAxK6opG8GQK",
+   "parentId": "Sc8nRpooApxHuGCrA",
    "left": 939,
    "right": 948,
    "libraryNodeId": "hJwWAhCgcgunamXb4",
+   "_id": "RSzQMyLLRpda9YDG8",
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
    "inactive": true,
-   "usesLeft": 1,
-   "_id": "c45Q6KnmNdgaiYgJT"
+   "usesLeft": 1
   },
   {
    "description": {
@@ -23481,15 +23424,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "c45Q6KnmNdgaiYgJT",
+   "parentId": "RSzQMyLLRpda9YDG8",
    "left": 940,
    "right": 947,
    "libraryNodeId": "7tLjLWAAnfuyEqwGQ",
+   "_id": "agCddhfzFknbnqxhu",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
-   "inactive": true,
-   "_id": "4Z6TtKPesQA4maMyj"
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
+   "inactive": true
   },
   {
    "actionType": "free",
@@ -23556,15 +23499,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "4Z6TtKPesQA4maMyj",
+   "parentId": "agCddhfzFknbnqxhu",
    "left": 941,
    "right": 946,
    "libraryNodeId": "K3yajj5nMsginZ33f",
+   "_id": "RqjMyJ9PkWSCPWMxd",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
-   "inactive": true,
-   "_id": "eidp72HDiQCQ8NxPD"
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
+   "inactive": true
   },
   {
    "dc": {
@@ -23615,15 +23558,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "eidp72HDiQCQ8NxPD",
+   "parentId": "RqjMyJ9PkWSCPWMxd",
    "left": 942,
    "right": 945,
    "libraryNodeId": "hnb9BTCiMiajEQGNR",
+   "_id": "cXArJ2iX6zGEyQSc9",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
-   "inactive": true,
-   "_id": "eFXKaPYLD2XJKmq5B"
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
+   "inactive": true
   },
   {
    "branchType": "failedSave",
@@ -23634,15 +23577,15 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "eFXKaPYLD2XJKmq5B",
+   "parentId": "cXArJ2iX6zGEyQSc9",
    "left": 943,
    "right": 944,
    "libraryNodeId": "hd2p2jYQzHdKN64xv",
+   "_id": "CS4nN8zHnYFRasRBM",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
-   "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
-   "inactive": true,
-   "_id": "86ovRrfyZ3EbnM74P"
+   "deactivatingToggleId": "JkSQbTyz5WwZXgyXo",
+   "inactive": true
   },
   {
    "calculation": "true",
@@ -23655,11 +23598,11 @@
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
    },
-   "parentId": "Ds3Le89gQ7XD6GvvK",
+   "parentId": "oErhf7SK8SG5nww62",
    "left": 951,
    "right": 952,
    "libraryNodeId": "8tz4PxozTiX2nxARh",
-   "_id": "23DniY8AaqSJYw5Jn"
+   "_id": "HSa5S3WwbFYeRm69B"
   },
   {
    "color": "#e91e63",
@@ -25898,10 +25841,10 @@
    "_propId": "Ac3qpyfL8ySLAZNAD"
   },
   "beguilingMagicUse": {
-   "_propId": "nKfCjqYCW6Z26YywK"
+   "_propId": "xuhCW2GXnT7JZcgHM"
   },
   "glamourBard": {
-   "_propId": "23DniY8AaqSJYw5Jn"
+   "_propId": "HSa5S3WwbFYeRm69B"
   },
   "valueEquipment": {
    "value": 4
