@@ -22,7 +22,7 @@
    },
    "propCount": 521,
    "computeVersion": "e3190da2",
-   "lastComputedAt": "2026-12-14T21:26:59.768Z",
+   "lastComputedAt": "2026-12-14T21:33:07.584Z",
    "_id": "rKXQHswxHph7zbQ4J"
   }
  ],
@@ -7287,7 +7287,7 @@
    },
    "parentId": "NJ767nQd5AvJ6eebC",
    "left": 335,
-   "right": 400,
+   "right": 398,
    "libraryNodeId": "wNQKBrXm8bDTdRKkr",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -7324,7 +7324,7 @@
    },
    "parentId": "YLwiDtqren5pPaWua",
    "left": 336,
-   "right": 399,
+   "right": 397,
    "libraryNodeId": "ZHrxmihGY2KhZMigy",
    "_id": "kKyp3asCXfgGxHWfS"
   },
@@ -7532,7 +7532,7 @@
    },
    "parentId": "kKyp3asCXfgGxHWfS",
    "left": 349,
-   "right": 378,
+   "right": 376,
    "libraryNodeId": "DgQb6Njy9ZoZELwqz",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -7564,7 +7564,7 @@
    },
    "parentId": "hWNPRKhLn3AGbJ3B7",
    "left": 350,
-   "right": 377,
+   "right": 375,
    "libraryNodeId": "vc38544uGYFxz3M2L",
    "_id": "StiQ2SRAgsK7xNSrg"
   },
@@ -7641,7 +7641,7 @@
    },
    "parentId": "StiQ2SRAgsK7xNSrg",
    "left": 351,
-   "right": 374,
+   "right": 372,
    "libraryNodeId": "CMBYzSovMwu3SNksN",
    "abilityMod": 5,
    "_id": "6SbPjuMWhW2pqaxRq"
@@ -7682,10 +7682,10 @@
    },
    "parentId": "6SbPjuMWhW2pqaxRq",
    "left": 352,
-   "right": 357,
+   "right": 355,
    "libraryNodeId": "GxEboTfofi8fjsHbB",
-   "spaceLeft": -1,
-   "totalFilled": 2,
+   "spaceLeft": 0,
+   "totalFilled": 1,
    "_id": "2pZ9mBzeWCK376ger"
   },
   {
@@ -7739,8 +7739,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2pZ9mBzeWCK376ger",
-   "left": 355,
-   "right": 356,
+   "left": 353,
+   "right": 354,
    "libraryNodeId": "jHEMs5F39hgjLq2ab",
    "_id": "jgvjvcMFam7JiGbCE"
   },
@@ -7780,8 +7780,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6SbPjuMWhW2pqaxRq",
-   "left": 358,
-   "right": 367,
+   "left": 356,
+   "right": 365,
    "libraryNodeId": "LFMfkqPqXAjKg9hBD",
    "_id": "sd32rucYcNTag4tgW"
   },
@@ -7847,8 +7847,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sd32rucYcNTag4tgW",
-   "left": 359,
-   "right": 362,
+   "left": 357,
+   "right": 360,
    "libraryNodeId": "CnWqJp7noBXDp3YL3",
    "usesLeft": 1,
    "_id": "qYd5gHYoeFLM3ToQ3"
@@ -7870,8 +7870,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qYd5gHYoeFLM3ToQ3",
-   "left": 360,
-   "right": 361,
+   "left": 358,
+   "right": 359,
    "libraryNodeId": "f6BbBkhqba7RPKQiC",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -7936,8 +7936,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sd32rucYcNTag4tgW",
-   "left": 363,
-   "right": 366,
+   "left": 361,
+   "right": 364,
    "libraryNodeId": "j7Aqc4j6C9ZTQptyi",
    "_id": "rcWXeT2JwNz6QhBZQ"
   },
@@ -7958,8 +7958,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "rcWXeT2JwNz6QhBZQ",
-   "left": 364,
-   "right": 365,
+   "left": 362,
+   "right": 363,
    "libraryNodeId": "f6BbBkhqba7RPKQiC",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -8001,8 +8001,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6SbPjuMWhW2pqaxRq",
-   "left": 368,
-   "right": 373,
+   "left": 366,
+   "right": 371,
    "libraryNodeId": "vxgwwCrDafihXPA9q",
    "_id": "L9eTNyofrSEAFDtAd"
   },
@@ -8066,8 +8066,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "L9eTNyofrSEAFDtAd",
-   "left": 369,
-   "right": 370,
+   "left": 367,
+   "right": 368,
    "libraryNodeId": "TNbsApzjsjXkhTP4s",
    "usesLeft": 1,
    "_id": "uFedA2xz2cgfXCY2N"
@@ -8127,8 +8127,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "L9eTNyofrSEAFDtAd",
-   "left": 371,
-   "right": 372,
+   "left": 369,
+   "right": 370,
    "libraryNodeId": "KK3zfhHeGdkkmZcwJ",
    "_id": "JufFbzo2oTsshMjJ6"
   },
@@ -8144,8 +8144,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "StiQ2SRAgsK7xNSrg",
-   "left": 375,
-   "right": 376,
+   "left": 373,
+   "right": 374,
    "libraryNodeId": "goXnZe9uq2tKLgeLQ",
    "_id": "bJLZokXnjNbqbQQWe"
   },
@@ -8186,8 +8186,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kKyp3asCXfgGxHWfS",
-   "left": 379,
-   "right": 384,
+   "left": 377,
+   "right": 382,
    "libraryNodeId": "uyn7Ls6seE43FePyi",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -8223,8 +8223,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tnTgwmQuK8ezwpfEr",
-   "left": 380,
-   "right": 383,
+   "left": 378,
+   "right": 381,
    "libraryNodeId": "hYAZEqvvntL4GLPzq",
    "_id": "SrYrzyTBNozRowB9F"
   },
@@ -8261,8 +8261,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SrYrzyTBNozRowB9F",
-   "left": 381,
-   "right": 382,
+   "left": 379,
+   "right": 380,
    "libraryNodeId": "pEZ4o2KHcMLfbjQ6A",
    "definitions": [
     {
@@ -8294,8 +8294,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kKyp3asCXfgGxHWfS",
-   "left": 385,
-   "right": 386,
+   "left": 383,
+   "right": 384,
    "libraryNodeId": "bDgcJBfmvoZWBwKeH",
    "_id": "qS3aBz77gK7pSwYuT"
   },
@@ -8357,8 +8357,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kKyp3asCXfgGxHWfS",
-   "left": 387,
-   "right": 392,
+   "left": 385,
+   "right": 390,
    "libraryNodeId": "XhoiQRt2qsQ5FeNFX",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -8397,8 +8397,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "An4F2bdbNXvt3i66D",
-   "left": 388,
-   "right": 391,
+   "left": 386,
+   "right": 389,
    "libraryNodeId": "6oCZ3yniYfABN2BcP",
    "_id": "g23ahfngCbqorMGkX"
   },
@@ -8416,8 +8416,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "g23ahfngCbqorMGkX",
-   "left": 389,
-   "right": 390,
+   "left": 387,
+   "right": 388,
    "libraryNodeId": "vLH7YveFS9fqZiSPJ",
    "_id": "q9QaxwtMZLvogrcku"
   },
@@ -8440,8 +8440,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kKyp3asCXfgGxHWfS",
-   "left": 393,
-   "right": 396,
+   "left": 391,
+   "right": 394,
    "libraryNodeId": "ctEu257uE7AXW2SnA",
    "_id": "RABLTPXAzTpDsNhJT"
   },
@@ -8463,8 +8463,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RABLTPXAzTpDsNhJT",
-   "left": 394,
-   "right": 395,
+   "left": 392,
+   "right": 393,
    "libraryNodeId": "A6i8wfm4dYpd8ku5g",
    "_id": "uMbeNiZmtP3BqHu6h"
   },
@@ -8480,8 +8480,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kKyp3asCXfgGxHWfS",
-   "left": 397,
-   "right": 398,
+   "left": 395,
+   "right": 396,
    "libraryNodeId": "WAg8Ci8zZZzPhp455",
    "_id": "D94fGDch54eRaviJd"
   },
@@ -8527,8 +8527,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 401,
-   "right": 414,
+   "left": 399,
+   "right": 412,
    "libraryNodeId": "mL9xr95WN7HrSeXkG",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -8558,8 +8558,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ywoj34kdBSiLCXcPL",
-   "left": 402,
-   "right": 405,
+   "left": 400,
+   "right": 403,
    "libraryNodeId": "WP7ey52XYzEJ4SW6b",
    "_id": "5j3QTg2P6fmCHNA84"
   },
@@ -8582,8 +8582,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "5j3QTg2P6fmCHNA84",
-   "left": 403,
-   "right": 404,
+   "left": 401,
+   "right": 402,
    "libraryNodeId": "xRv6wcf58emrXMArR",
    "abilityMod": 0,
    "proficiency": 1,
@@ -8615,8 +8615,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ywoj34kdBSiLCXcPL",
-   "left": 406,
-   "right": 409,
+   "left": 404,
+   "right": 407,
    "libraryNodeId": "WP7ey52XYzEJ4SW6b",
    "_id": "RPGdpfjNbzsgir3Ai"
   },
@@ -8639,8 +8639,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RPGdpfjNbzsgir3Ai",
-   "left": 407,
-   "right": 408,
+   "left": 405,
+   "right": 406,
    "libraryNodeId": "xRv6wcf58emrXMArR",
    "abilityMod": 0,
    "proficiency": 1,
@@ -8675,8 +8675,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ywoj34kdBSiLCXcPL",
-   "left": 410,
-   "right": 413,
+   "left": 408,
+   "right": 411,
    "libraryNodeId": "AY2kq8aCx3NaEjsNy",
    "_id": "udWfpxGCSgbehgtxW"
   },
@@ -8699,8 +8699,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "udWfpxGCSgbehgtxW",
-   "left": 411,
-   "right": 412,
+   "left": 409,
+   "right": 410,
    "libraryNodeId": "HcYq4c64rg45EamsA",
    "abilityMod": 0,
    "proficiency": 1,
@@ -8800,8 +8800,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 415,
-   "right": 464,
+   "left": 413,
+   "right": 462,
    "libraryNodeId": "npM7LGfq3cZ9qoi2c",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -8840,8 +8840,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Zwsk6tuiSXxjehsid",
-   "left": 416,
-   "right": 463,
+   "left": 414,
+   "right": 461,
    "libraryNodeId": "bjJpvYkAJRCyc8kQk",
    "_id": "s9g9igwEsoFRr5qrS"
   },
@@ -8899,8 +8899,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "s9g9igwEsoFRr5qrS",
-   "left": 417,
-   "right": 426,
+   "left": 415,
+   "right": 424,
    "libraryNodeId": "hFGJ9MShXrFsMBynR",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -8933,8 +8933,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6kC27hJzwPX3p4kRQ",
-   "left": 418,
-   "right": 421,
+   "left": 416,
+   "right": 419,
    "libraryNodeId": "btYXApzn4J5AFN6t9",
    "_id": "4dy58tHafvXebKwLM"
   },
@@ -8971,8 +8971,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4dy58tHafvXebKwLM",
-   "left": 419,
-   "right": 420,
+   "left": 417,
+   "right": 418,
    "libraryNodeId": "7RHjZcjEBb8JkdS9P",
    "_id": "JM234dvrvWYFKQMfs"
   },
@@ -9003,8 +9003,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6kC27hJzwPX3p4kRQ",
-   "left": 422,
-   "right": 425,
+   "left": 420,
+   "right": 423,
    "libraryNodeId": "x9vj3EtvneXNGYh8X",
    "_id": "cE6TwgeaopFvNkBH4"
   },
@@ -9041,8 +9041,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "cE6TwgeaopFvNkBH4",
-   "left": 423,
-   "right": 424,
+   "left": 421,
+   "right": 422,
    "libraryNodeId": "BrEN7XCHoKgCrov5i",
    "_id": "5tZaK3zwjRZrq8wFu"
   },
@@ -9063,8 +9063,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "s9g9igwEsoFRr5qrS",
-   "left": 427,
-   "right": 428,
+   "left": 425,
+   "right": 426,
    "libraryNodeId": "47qpvDuyWCTKPCs6q",
    "_id": "Xn9Cbs2qBHMB5458w"
   },
@@ -9083,8 +9083,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "s9g9igwEsoFRr5qrS",
-   "left": 429,
-   "right": 456,
+   "left": 427,
+   "right": 454,
    "libraryNodeId": "uzrCCfj2vdqjFFaFi",
    "_id": "w2pueKqfhBC7Wxqbr"
   },
@@ -9129,8 +9129,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "w2pueKqfhBC7Wxqbr",
-   "left": 430,
-   "right": 433,
+   "left": 428,
+   "right": 431,
    "libraryNodeId": "xtvDhuxLZyKJodRYE",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -9178,8 +9178,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "fisn2yh2CGZ4hCTW2",
-   "left": 431,
-   "right": 432,
+   "left": 429,
+   "right": 430,
    "libraryNodeId": "eoYWSxPFx7jERPjrL",
    "definitions": [
     {
@@ -9248,8 +9248,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "w2pueKqfhBC7Wxqbr",
-   "left": 434,
-   "right": 435,
+   "left": 432,
+   "right": 433,
    "libraryNodeId": "bY4Nh4TZp2ycbDBi5",
    "definitions": [
     {
@@ -9369,8 +9369,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "w2pueKqfhBC7Wxqbr",
-   "left": 436,
-   "right": 455,
+   "left": 434,
+   "right": 453,
    "libraryNodeId": "LjCQky7QEQDWtFTdJ",
    "abilityMod": 5,
    "_id": "PpecwYTmHvBrSQ5yr"
@@ -9411,8 +9411,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PpecwYTmHvBrSQ5yr",
-   "left": 437,
-   "right": 442,
+   "left": 435,
+   "right": 440,
    "libraryNodeId": "PuqhbLTbuTBrP9ryg",
    "spaceLeft": 0,
    "totalFilled": 2,
@@ -9467,8 +9467,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jCRF5iXZyf7mjJszg",
-   "left": 438,
-   "right": 439,
+   "left": 436,
+   "right": 437,
    "libraryNodeId": "ue9RXGwoS5peKP9Kg",
    "_id": "6iBSJx8fA5un8Gopf"
   },
@@ -9517,8 +9517,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jCRF5iXZyf7mjJszg",
-   "left": 440,
-   "right": 441,
+   "left": 438,
+   "right": 439,
    "libraryNodeId": "Jn2Ye3wzLD8QwbgMr",
    "_id": "k5TYHxX5QB8Fc98ew"
   },
@@ -9559,8 +9559,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PpecwYTmHvBrSQ5yr",
-   "left": 443,
-   "right": 452,
+   "left": 441,
+   "right": 450,
    "libraryNodeId": "hwqEcjTZitNa9cKD7",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -9689,8 +9689,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JjfmC6r6cM8axHxjL",
-   "left": 444,
-   "right": 451,
+   "left": 442,
+   "right": 449,
    "libraryNodeId": "F3T3s9sYnRdWRbrjB",
    "_id": "QBuyjfQxcAPKraSzX"
   },
@@ -9704,8 +9704,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "QBuyjfQxcAPKraSzX",
-   "left": 445,
-   "right": 450,
+   "left": 443,
+   "right": 448,
    "libraryNodeId": "bSZtHxbxzbh3hhb5c",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -9776,8 +9776,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zTNiFNLXp3wqfTtan",
-   "left": 446,
-   "right": 447,
+   "left": 444,
+   "right": 445,
    "libraryNodeId": "8s4jZS3JPQYmWBSEi",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -9800,8 +9800,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zTNiFNLXp3wqfTtan",
-   "left": 448,
-   "right": 449,
+   "left": 446,
+   "right": 447,
    "libraryNodeId": "YvtPLAXiZu88j9mmk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -9873,8 +9873,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PpecwYTmHvBrSQ5yr",
-   "left": 453,
-   "right": 454,
+   "left": 451,
+   "right": 452,
    "libraryNodeId": "bmPk3vL9k22hyeQ76",
    "spaceLeft": 1,
    "totalFilled": 0,
@@ -9931,8 +9931,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "s9g9igwEsoFRr5qrS",
-   "left": 457,
-   "right": 458,
+   "left": 455,
+   "right": 456,
    "libraryNodeId": "8SvzqTZaPjoYcsmSP",
    "spaceLeft": 1,
    "totalFilled": 0,
@@ -9977,8 +9977,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "s9g9igwEsoFRr5qrS",
-   "left": 459,
-   "right": 462,
+   "left": 457,
+   "right": 460,
    "libraryNodeId": "YizCk8CBARrhcwMLr",
    "_id": "fXvjJ3WWm25msSvJA"
   },
@@ -10002,8 +10002,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "fXvjJ3WWm25msSvJA",
-   "left": 460,
-   "right": 461,
+   "left": 458,
+   "right": 459,
    "libraryNodeId": "ipm9jakQASuuyYABt",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10111,7 +10111,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 465,
+   "left": 463,
    "right": 982,
    "libraryNodeId": "ibZ6TsQ5noTYtJrBb",
    "spaceLeft": 0,
@@ -10156,7 +10156,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "h2C2FbrJGsGf7wBj9",
-   "left": 466,
+   "left": 464,
    "right": 981,
    "libraryNodeId": "Kt3yfSrzfRFwd4YCc",
    "_id": "g29pT5sAuzry9Qrpi"
@@ -10219,7 +10219,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "g29pT5sAuzry9Qrpi",
-   "left": 467,
+   "left": 465,
    "right": 976,
    "libraryNodeId": "oLSuGSupaqeQkhCrk",
    "level": 5,
@@ -10246,7 +10246,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
-   "left": 468,
+   "left": 466,
    "right": 813,
    "libraryNodeId": "YviEiwNw9Goafh98p",
    "_id": "kyqNrLATEqDTW59gM"
@@ -10286,8 +10286,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 469,
-   "right": 472,
+   "left": 467,
+   "right": 470,
    "libraryNodeId": "uPBdQb6qcT8LqzjyT",
    "_id": "rwPfpmka4jAQ2uSwa"
   },
@@ -10323,8 +10323,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "rwPfpmka4jAQ2uSwa",
-   "left": 470,
-   "right": 471,
+   "left": 468,
+   "right": 469,
    "libraryNodeId": "2Fx23D8cGrqPoiexC",
    "advantage": 0,
    "constitutionMod": 1,
@@ -10470,8 +10470,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 473,
-   "right": 474,
+   "left": 471,
+   "right": 472,
    "libraryNodeId": "ffzHtu6ZrjQCqBQd2",
    "_id": "XAAAxrch5yuA8Wf46"
   },
@@ -10501,8 +10501,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 475,
-   "right": 482,
+   "left": 473,
+   "right": 480,
    "libraryNodeId": "nojo3HyS7qsHhKZ6K",
    "_id": "zpEj45uLRo2oYTS9e"
   },
@@ -10519,8 +10519,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zpEj45uLRo2oYTS9e",
-   "left": 476,
-   "right": 477,
+   "left": 474,
+   "right": 475,
    "libraryNodeId": "P64N88LJ5MNtLzFrC",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10560,8 +10560,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zpEj45uLRo2oYTS9e",
-   "left": 478,
-   "right": 479,
+   "left": 476,
+   "right": 477,
    "libraryNodeId": "eJ6DqakNxXAjWx86p",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10592,8 +10592,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zpEj45uLRo2oYTS9e",
-   "left": 480,
-   "right": 481,
+   "left": 478,
+   "right": 479,
    "libraryNodeId": "hqCvPbSi69RenYdyq",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10640,8 +10640,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 483,
-   "right": 500,
+   "left": 481,
+   "right": 498,
    "libraryNodeId": "MZiKCo4wFoRWxAXBe",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -10682,8 +10682,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "7wYzuuGPeqzfJzruH",
-   "left": 484,
-   "right": 489,
+   "left": 482,
+   "right": 487,
    "libraryNodeId": "5vDCok3MuuNzz9Mt7",
    "_id": "JbAW5vDKKaReBfvXg"
   },
@@ -10707,8 +10707,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JbAW5vDKKaReBfvXg",
-   "left": 485,
-   "right": 486,
+   "left": 483,
+   "right": 484,
    "libraryNodeId": "wgrw5EtNb4o925tBh",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10730,8 +10730,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JbAW5vDKKaReBfvXg",
-   "left": 487,
-   "right": 488,
+   "left": 485,
+   "right": 486,
    "libraryNodeId": "JbMmaWPEgQdShyC67",
    "_id": "uKYhom9XvGDQpw4ay"
   },
@@ -10769,8 +10769,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "7wYzuuGPeqzfJzruH",
-   "left": 490,
-   "right": 493,
+   "left": 488,
+   "right": 491,
    "libraryNodeId": "t2b8E2HFPr385C7ta",
    "_id": "6gwtanwi2ECFNiziA"
   },
@@ -10794,8 +10794,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6gwtanwi2ECFNiziA",
-   "left": 491,
-   "right": 492,
+   "left": 489,
+   "right": 490,
    "libraryNodeId": "XQb2HJDxKaZipt5d2",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10840,8 +10840,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "7wYzuuGPeqzfJzruH",
-   "left": 494,
-   "right": 499,
+   "left": 492,
+   "right": 497,
    "libraryNodeId": "zhkACpA5vYs7o7QwL",
    "_id": "mriEK7KhEbBuP2oFf"
   },
@@ -10865,8 +10865,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mriEK7KhEbBuP2oFf",
-   "left": 495,
-   "right": 496,
+   "left": 493,
+   "right": 494,
    "libraryNodeId": "Rj7ypyCQD5uJChH4u",
    "abilityMod": 0,
    "proficiency": 1,
@@ -10888,8 +10888,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mriEK7KhEbBuP2oFf",
-   "left": 497,
-   "right": 498,
+   "left": 495,
+   "right": 496,
    "libraryNodeId": "XrtCn9YjspbcEn6aW",
    "_id": "bvBkSCauzRfz5AcNw"
   },
@@ -10935,8 +10935,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 501,
-   "right": 514,
+   "left": 499,
+   "right": 512,
    "libraryNodeId": "7AhyAfjuREX9Ezw8q",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -10977,8 +10977,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Jv4CWCcSgop92yEtm",
-   "left": 502,
-   "right": 505,
+   "left": 500,
+   "right": 503,
    "libraryNodeId": "LkYuR7oqygypuLq7h",
    "_id": "JPCmZXeduSSPPXkPR"
   },
@@ -10996,8 +10996,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JPCmZXeduSSPPXkPR",
-   "left": 503,
-   "right": 504,
+   "left": 501,
+   "right": 502,
    "libraryNodeId": "DatF38NyTzxn4HSLH",
    "_id": "GEmi97Yvxes7PTGA7"
   },
@@ -11030,8 +11030,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Jv4CWCcSgop92yEtm",
-   "left": 506,
-   "right": 509,
+   "left": 504,
+   "right": 507,
    "libraryNodeId": "4Jp7g5QovbnT4JKpJ",
    "_id": "8EeNPeYbzYXDP8mLN"
   },
@@ -11049,8 +11049,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "8EeNPeYbzYXDP8mLN",
-   "left": 507,
-   "right": 508,
+   "left": 505,
+   "right": 506,
    "libraryNodeId": "EZLWYjxHTtfKaudS5",
    "_id": "t6v3FJdmW5bfWjYji"
   },
@@ -11081,8 +11081,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Jv4CWCcSgop92yEtm",
-   "left": 510,
-   "right": 513,
+   "left": 508,
+   "right": 511,
    "libraryNodeId": "omq2oGz4Y4FdXoKse",
    "_id": "Ksb4HLKE57ztbFkCd"
   },
@@ -11100,8 +11100,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ksb4HLKE57ztbFkCd",
-   "left": 511,
-   "right": 512,
+   "left": 509,
+   "right": 510,
    "libraryNodeId": "XEp3eNruQmd6G3ibp",
    "_id": "JB5LeabgisyYCo83H"
   },
@@ -11141,8 +11141,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 515,
-   "right": 580,
+   "left": 513,
+   "right": 578,
    "libraryNodeId": "p3GwS47CxiztifvZ2",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -11174,8 +11174,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "i8unWr6pBsJLHsXjh",
-   "left": 516,
-   "right": 579,
+   "left": 514,
+   "right": 577,
    "libraryNodeId": "PHFYhxyt4CE8gAX5N",
    "_id": "JhGL3w6nABLtGMjag"
   },
@@ -11214,8 +11214,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 517,
-   "right": 520,
+   "left": 515,
+   "right": 518,
    "libraryNodeId": "BkjsZ5aWj5aBM3fZn",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -11261,8 +11261,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4vW6sJ3iwm5ZQzMQ7",
-   "left": 518,
-   "right": 519,
+   "left": 516,
+   "right": 517,
    "libraryNodeId": "DW3taPcC4vJMkbckP",
    "_id": "HApYfGFu2qLsscKuw"
   },
@@ -11279,8 +11279,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 521,
-   "right": 530,
+   "left": 519,
+   "right": 528,
    "libraryNodeId": "wpRNaPDZBfvdZZ7dj",
    "carriedValue": 19,
    "carriedWeight": 0.38,
@@ -11315,8 +11315,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 522,
-   "right": 523,
+   "left": 520,
+   "right": 521,
    "libraryNodeId": "Pa798FReb4ZZYsqBr",
    "_id": "RJ8pybQgD4zRYWJZc"
   },
@@ -11347,8 +11347,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 524,
-   "right": 525,
+   "left": 522,
+   "right": 523,
    "libraryNodeId": "T8P9r83xptm4WhoPu",
    "_id": "R4HTt94JAvR4xq4k4"
   },
@@ -11379,8 +11379,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 526,
-   "right": 527,
+   "left": 524,
+   "right": 525,
    "libraryNodeId": "Yfnf9tKuERHC83d2s",
    "_id": "gtYnESiv5rMiaJHT2"
   },
@@ -11411,8 +11411,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 528,
-   "right": 529,
+   "left": 526,
+   "right": 527,
    "libraryNodeId": "u4fRn94ZHQpuocye9",
    "_id": "NaN64xBix2c5sLFJC"
   },
@@ -11456,8 +11456,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 531,
-   "right": 540,
+   "left": 529,
+   "right": 538,
    "libraryNodeId": "QxDdXjvXbqvjxdCWv",
    "_id": "nmKWHefZNvGX7P9SG"
   },
@@ -11505,8 +11505,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 532,
-   "right": 533,
+   "left": 530,
+   "right": 531,
    "libraryNodeId": "sEkNiAahpRLBz4g6d",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -11546,8 +11546,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 534,
-   "right": 537,
+   "left": 532,
+   "right": 535,
    "libraryNodeId": "FeeKrzH7dKXYgd2ms",
    "deactivatedByAncestor": true,
    "deactivatedBySelf": true,
@@ -11571,8 +11571,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ThRHDDXEpNXruZMc5",
-   "left": 535,
-   "right": 536,
+   "left": 533,
+   "right": 534,
    "libraryNodeId": "J86KqwXdxn5WTWtu9",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -11591,8 +11591,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 538,
-   "right": 539,
+   "left": 536,
+   "right": 537,
    "libraryNodeId": "uxZ2MaxF8swhZHXXk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -11629,8 +11629,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 541,
-   "right": 578,
+   "left": 539,
+   "right": 576,
    "libraryNodeId": "aAA8a45TFwZ2mtuNs",
    "_id": "nrxEKQWseShod2HGC"
   },
@@ -11670,8 +11670,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 542,
-   "right": 545,
+   "left": 540,
+   "right": 543,
    "libraryNodeId": "CdRPdogmXvBDmxzLK",
    "_id": "A26L39qjJhcYf2sYw"
   },
@@ -11692,8 +11692,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "A26L39qjJhcYf2sYw",
-   "left": 543,
-   "right": 544,
+   "left": 541,
+   "right": 542,
    "libraryNodeId": "K4GAZkyuKuToikDky",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -11737,8 +11737,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 546,
-   "right": 547,
+   "left": 544,
+   "right": 545,
    "libraryNodeId": "wfsHa5j4dw4TL47oN",
    "_id": "Ht4RRkFoEah7Rj3Qa"
   },
@@ -11777,8 +11777,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 548,
-   "right": 551,
+   "left": 546,
+   "right": 549,
    "libraryNodeId": "3jkthvE58rsKjE2yB",
    "_id": "CGxMYGhr5yQz7pwdN"
   },
@@ -11810,8 +11810,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "CGxMYGhr5yQz7pwdN",
-   "left": 549,
-   "right": 550,
+   "left": 547,
+   "right": 548,
    "libraryNodeId": "Ai7tRwYPTwjF22Gn4",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -11853,8 +11853,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 552,
-   "right": 553,
+   "left": 550,
+   "right": 551,
    "libraryNodeId": "4CuqtKjzPTiJACu7E",
    "_id": "Mr5DL4hzoguZJ3JxB"
   },
@@ -11895,8 +11895,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 554,
-   "right": 555,
+   "left": 552,
+   "right": 553,
    "libraryNodeId": "AaFjNByJaWn7qCjxu",
    "_id": "86SecL9TqMaeiXoZD"
   },
@@ -11936,8 +11936,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 556,
-   "right": 559,
+   "left": 554,
+   "right": 557,
    "libraryNodeId": "pM57F4DwCPPa2aMWu",
    "_id": "dzjrspcbFhmosADeY"
   },
@@ -11958,8 +11958,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "dzjrspcbFhmosADeY",
-   "left": 557,
-   "right": 558,
+   "left": 555,
+   "right": 556,
    "libraryNodeId": "SyhmHXqNhCzDQy9fi",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12003,8 +12003,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 560,
-   "right": 563,
+   "left": 558,
+   "right": 561,
    "libraryNodeId": "vghxpw7Y7pciRteRq",
    "_id": "CQh6Fqzij9549mA3d"
   },
@@ -12022,8 +12022,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "CQh6Fqzij9549mA3d",
-   "left": 561,
-   "right": 562,
+   "left": 559,
+   "right": 560,
    "libraryNodeId": "m9ejvy5j2Ca5T7oHX",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12108,8 +12108,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 564,
-   "right": 575,
+   "left": 562,
+   "right": 573,
    "libraryNodeId": "AeAFwKTtsEGhFNyMM",
    "_id": "sWzDJGFREZvs7XyGb"
   },
@@ -12202,8 +12202,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sWzDJGFREZvs7XyGb",
-   "left": 565,
-   "right": 572,
+   "left": 563,
+   "right": 570,
    "libraryNodeId": "4ba6iruz4NAJ3TWiH",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12259,8 +12259,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gBWn86jjYmvXGt6jg",
-   "left": 566,
-   "right": 571,
+   "left": 564,
+   "right": 569,
    "libraryNodeId": "crqGXBQpJGWFBShf8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12275,8 +12275,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "aMKDJt85dPTZyvhs6",
-   "left": 567,
-   "right": 570,
+   "left": 565,
+   "right": 568,
    "libraryNodeId": "JPmusad4jpTB8wyut",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12298,8 +12298,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "iaY9rCkXW2M9eZH5p",
-   "left": 568,
-   "right": 569,
+   "left": 566,
+   "right": 567,
    "libraryNodeId": "SYyrwDwzDyQCrdvap",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12357,8 +12357,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sWzDJGFREZvs7XyGb",
-   "left": 573,
-   "right": 574,
+   "left": 571,
+   "right": 572,
    "libraryNodeId": "2rb47GZBBmpAi3dfG",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12402,8 +12402,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 576,
-   "right": 577,
+   "left": 574,
+   "right": 575,
    "libraryNodeId": "ZschmDRxDN4AqSzB3",
    "_id": "4iYd7pAr5K5rMMN2b"
   },
@@ -12430,7 +12430,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 581,
+   "left": 579,
    "right": 804,
    "libraryNodeId": "Kc5kaFaLdrBvTBzmG",
    "_id": "x9SMksrJNbzLSBmsN"
@@ -12806,7 +12806,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "x9SMksrJNbzLSBmsN",
-   "left": 582,
+   "left": 580,
    "right": 739,
    "libraryNodeId": "XQbCwhhQxkxoLjdAf",
    "abilityMod": 5,
@@ -12826,7 +12826,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "aTpGcpbgT8tfAAzxn",
-   "left": 583,
+   "left": 581,
    "right": 732,
    "libraryNodeId": "6YfK9hfjMRzh3Qbco",
    "_id": "hqhEa6ke3tJm9d7pi"
@@ -12845,8 +12845,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 584,
-   "right": 585,
+   "left": 582,
+   "right": 583,
    "libraryNodeId": "SToH9REgijp2rkyid",
    "_id": "tn9qHJgbNcQnW9Krj"
   },
@@ -13018,8 +13018,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 586,
-   "right": 611,
+   "left": 584,
+   "right": 609,
    "libraryNodeId": "wsyqK3rXxtxgDDjiT",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -13147,8 +13147,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 587,
-   "right": 602,
+   "left": 585,
+   "right": 600,
    "libraryNodeId": "qLNDma7AeEmydBPs2",
    "_id": "nDkq7mg25tr9BX4nb"
   },
@@ -13249,8 +13249,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nDkq7mg25tr9BX4nb",
-   "left": 588,
-   "right": 589,
+   "left": 586,
+   "right": 587,
    "libraryNodeId": "GH235o9otXt53LuJh",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13289,8 +13289,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nDkq7mg25tr9BX4nb",
-   "left": 590,
-   "right": 601,
+   "left": 588,
+   "right": 599,
    "libraryNodeId": "kG5BZgHDvJw5mBcKg",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13306,8 +13306,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DJYPZubdznc9m8EKy",
-   "left": 591,
-   "right": 594,
+   "left": 589,
+   "right": 592,
    "libraryNodeId": "rJuGN6jr869zkhTqS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13351,8 +13351,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "LDsgjqmSJWvXktAgu",
-   "left": 592,
-   "right": 593,
+   "left": 590,
+   "right": 591,
    "libraryNodeId": "ixeNgsi5ht7q8nTdS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13388,8 +13388,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DJYPZubdznc9m8EKy",
-   "left": 595,
-   "right": 600,
+   "left": 593,
+   "right": 598,
    "libraryNodeId": "CmxYXyHsQGWNnxBPf",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13405,8 +13405,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Gqgx6yJ7fraknDtGt",
-   "left": 596,
-   "right": 599,
+   "left": 594,
+   "right": 597,
    "libraryNodeId": "qmoPzBXdaR4wB8ctZ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13464,8 +13464,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bojDkJmd3oodqAQ4f",
-   "left": 597,
-   "right": 598,
+   "left": 595,
+   "right": 596,
    "libraryNodeId": "w6H8sCFeg7arXqMKc",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13642,8 +13642,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 603,
-   "right": 608,
+   "left": 601,
+   "right": 606,
    "libraryNodeId": "BNhLHYLP8DDqunccX",
    "_id": "qvkzSdsE3EbRGFY6J"
   },
@@ -13684,8 +13684,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qvkzSdsE3EbRGFY6J",
-   "left": 604,
-   "right": 607,
+   "left": 602,
+   "right": 605,
    "libraryNodeId": "kBRKAbXMSBte2roZa",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13774,8 +13774,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "AQZ59YhZnad99wizC",
-   "left": 605,
-   "right": 606,
+   "left": 603,
+   "right": 604,
    "libraryNodeId": "N9zv27uozCWGJjHLf",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13832,8 +13832,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 609,
-   "right": 610,
+   "left": 607,
+   "right": 608,
    "libraryNodeId": "rQt396DWTiN9AugDc",
    "_id": "aGcFRHLeEbyvuWDp2"
   },
@@ -13876,10 +13876,10 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 612,
+   "left": 610,
    "right": 727,
    "libraryNodeId": "WALdfBttEcQKKNQsw",
-   "totalFilled": 8,
+   "totalFilled": 9,
    "_id": "qrLM86nq7SZrywyka"
   },
   {
@@ -13990,8 +13990,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 613,
-   "right": 622,
+   "left": 611,
+   "right": 620,
    "libraryNodeId": "8c9gPGfQobJ8tRwwC",
    "_id": "HKxcurGf8BkHPCgRY"
   },
@@ -14028,8 +14028,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "HKxcurGf8BkHPCgRY",
-   "left": 614,
-   "right": 621,
+   "left": 612,
+   "right": 619,
    "libraryNodeId": "Ahngcmu2c2hDK5Z6b",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14045,8 +14045,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KPzSk6XpfJNZ33ELM",
-   "left": 615,
-   "right": 620,
+   "left": 613,
+   "right": 618,
    "libraryNodeId": "rHoLiNsqcvQRuEBGW",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14082,8 +14082,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "5QhMovy5PvxNeuxt7",
-   "left": 616,
-   "right": 619,
+   "left": 614,
+   "right": 617,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14101,8 +14101,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Cahm9sWyGsEZne4rn",
-   "left": 617,
-   "right": 618,
+   "left": 615,
+   "right": 616,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14219,8 +14219,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 623,
-   "right": 632,
+   "left": 621,
+   "right": 630,
    "libraryNodeId": "abADqxHqSQ9qpSvce",
    "_id": "TcgweinDnmTmErkCw"
   },
@@ -14257,8 +14257,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "TcgweinDnmTmErkCw",
-   "left": 624,
-   "right": 631,
+   "left": 622,
+   "right": 629,
    "libraryNodeId": "n3CxoggWEa3EKERsM",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14274,8 +14274,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "L9rjYXpsD44Py7i4X",
-   "left": 625,
-   "right": 630,
+   "left": 623,
+   "right": 628,
    "libraryNodeId": "ipP8djetsWbXZ9WaL",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14311,8 +14311,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "GAxciGjM36NGznuNn",
-   "left": 626,
-   "right": 629,
+   "left": 624,
+   "right": 627,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14330,8 +14330,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "8rbe27CwLRkngySL9",
-   "left": 627,
-   "right": 628,
+   "left": 625,
+   "right": 626,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14454,8 +14454,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 633,
-   "right": 646,
+   "left": 631,
+   "right": 644,
    "libraryNodeId": "drYZ6Ki97fG35aMri",
    "_id": "pZ9NDCveNHLAGoHsS"
   },
@@ -14524,8 +14524,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "pZ9NDCveNHLAGoHsS",
-   "left": 634,
-   "right": 635,
+   "left": 632,
+   "right": 633,
    "libraryNodeId": "YDvstups2q6fiHBj6",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14564,8 +14564,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "pZ9NDCveNHLAGoHsS",
-   "left": 636,
-   "right": 645,
+   "left": 634,
+   "right": 643,
    "libraryNodeId": "2DayMuHELbmqdQdx8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14581,8 +14581,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SvwygBqnaHgo7Exx3",
-   "left": 637,
-   "right": 640,
+   "left": 635,
+   "right": 638,
    "libraryNodeId": "CYWHezad7dG4G4CsD",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14624,8 +14624,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ZJ3Grtx8ZyiiG6dnC",
-   "left": 638,
-   "right": 639,
+   "left": 636,
+   "right": 637,
    "libraryNodeId": "Sh89gCjE45C5zPd4R",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14641,8 +14641,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SvwygBqnaHgo7Exx3",
-   "left": 641,
-   "right": 644,
+   "left": 639,
+   "right": 642,
    "libraryNodeId": "HdJvGz6f2Z2vg8MBe",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14692,8 +14692,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "c4prk2984MsuQmGdF",
-   "left": 642,
-   "right": 643,
+   "left": 640,
+   "right": 641,
    "libraryNodeId": "AHfDQ8AHtekhn4Zku",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14816,8 +14816,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 647,
-   "right": 650,
+   "left": 645,
+   "right": 648,
    "libraryNodeId": "6gF847Lwe8d3fND3a",
    "_id": "N8ZSZrpWacMFME8Ds"
   },
@@ -14907,8 +14907,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "N8ZSZrpWacMFME8Ds",
-   "left": 648,
-   "right": 649,
+   "left": 646,
+   "right": 647,
    "libraryNodeId": "yfk5g9TkeFygB5pS2",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14968,8 +14968,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 651,
-   "right": 680,
+   "left": 649,
+   "right": 678,
    "libraryNodeId": "4FDrphYs6MfWL2Ac4",
    "_id": "cED3MQMTvEfZYPzeG"
   },
@@ -14993,8 +14993,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "cED3MQMTvEfZYPzeG",
-   "left": 652,
-   "right": 679,
+   "left": 650,
+   "right": 677,
    "libraryNodeId": "iuBjgYMngzxaiHsNF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15031,8 +15031,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2csmMPFT26XhZnj4F",
-   "left": 653,
-   "right": 654,
+   "left": 651,
+   "right": 652,
    "libraryNodeId": "N5aGR83mcS3wyGH9t",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15067,8 +15067,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2csmMPFT26XhZnj4F",
-   "left": 655,
-   "right": 678,
+   "left": 653,
+   "right": 676,
    "libraryNodeId": "hxgqj3JBt2MrG6myZ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15082,8 +15082,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "X7hN3PgDghBJxEeYh",
-   "left": 656,
-   "right": 677,
+   "left": 654,
+   "right": 675,
    "libraryNodeId": "EZMqnNK4DSQHGrFpk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15135,8 +15135,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 657,
-   "right": 658,
+   "left": 655,
+   "right": 656,
    "libraryNodeId": "7vPsKNxTpqjbrB5FJ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15178,8 +15178,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 659,
-   "right": 662,
+   "left": 657,
+   "right": 660,
    "libraryNodeId": "dsCM3K7pcJ6696Dxv",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15231,8 +15231,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ZakR5qgXDBSWd24Rq",
-   "left": 660,
-   "right": 661,
+   "left": 658,
+   "right": 659,
    "libraryNodeId": "Jvmh7esm9rs33TSxc",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15274,8 +15274,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 663,
-   "right": 666,
+   "left": 661,
+   "right": 664,
    "libraryNodeId": "PFNaGbo7Cu3nzRhqD",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15327,8 +15327,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "WkM88hCtmKcZsxA5c",
-   "left": 664,
-   "right": 665,
+   "left": 662,
+   "right": 663,
    "libraryNodeId": "NNGfq52MiyCn2aj6c",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15414,8 +15414,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 667,
-   "right": 676,
+   "left": 665,
+   "right": 674,
    "libraryNodeId": "Qxh7szyWPw336zeHn",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15430,8 +15430,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 668,
-   "right": 669,
+   "left": 666,
+   "right": 667,
    "libraryNodeId": "xi6tr4aZ3T6Pou9ua",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15468,8 +15468,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 670,
-   "right": 671,
+   "left": 668,
+   "right": 669,
    "libraryNodeId": "tk4skNypnDH67yFby",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15512,8 +15512,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 672,
-   "right": 675,
+   "left": 670,
+   "right": 673,
    "libraryNodeId": "Pi72hYmm3LTA9Ayen",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15531,8 +15531,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "7iCB5E5kYggZwBKXZ",
-   "left": 673,
-   "right": 674,
+   "left": 671,
+   "right": 672,
    "libraryNodeId": "qarTSL7AfmnA2LZx8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15661,8 +15661,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 681,
-   "right": 694,
+   "left": 679,
+   "right": 692,
    "libraryNodeId": "jkL8yEs9CxsjTi9rJ",
    "_id": "mwxf7xnfPJCrKtSJ2"
   },
@@ -15748,8 +15748,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mwxf7xnfPJCrKtSJ2",
-   "left": 682,
-   "right": 683,
+   "left": 680,
+   "right": 681,
    "libraryNodeId": "YM2awkA7DynXgEACz",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15788,8 +15788,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mwxf7xnfPJCrKtSJ2",
-   "left": 684,
-   "right": 693,
+   "left": 682,
+   "right": 691,
    "libraryNodeId": "qLjkc6ywE62jYS4dw",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15805,8 +15805,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hYTNTHhQsLYx4yGZb",
-   "left": 685,
-   "right": 688,
+   "left": 683,
+   "right": 686,
    "libraryNodeId": "8vzxnGHNYqdBdR7dS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15849,8 +15849,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "S8D2gXmZCPN8aNu65",
-   "left": 686,
-   "right": 687,
+   "left": 684,
+   "right": 685,
    "libraryNodeId": "SkmkPZxgALsNZHt9q",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15866,8 +15866,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hYTNTHhQsLYx4yGZb",
-   "left": 689,
-   "right": 692,
+   "left": 687,
+   "right": 690,
    "libraryNodeId": "CCGiX9hAeM7utKgNB",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15924,8 +15924,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "uvEWxiPjz3MiYhsYB",
-   "left": 690,
-   "right": 691,
+   "left": 688,
+   "right": 689,
    "libraryNodeId": "PrnMjHGzdHzRfWhs6",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16005,8 +16005,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 695,
-   "right": 706,
+   "left": 693,
+   "right": 704,
    "libraryNodeId": "ymRy7TjsRwpG88xcC",
    "_id": "cN47eAcCPvtsJQoHG"
   },
@@ -16043,8 +16043,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "cN47eAcCPvtsJQoHG",
-   "left": 696,
-   "right": 705,
+   "left": 694,
+   "right": 703,
    "libraryNodeId": "f66WCcL7jExW3m7m7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16060,8 +16060,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qSNzNXF7tkgyqwaen",
-   "left": 697,
-   "right": 704,
+   "left": 695,
+   "right": 702,
    "libraryNodeId": "xb6unHoDzGFtMhR3E",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16084,8 +16084,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Gds43QHGTyBGm87gD",
-   "left": 698,
-   "right": 703,
+   "left": 696,
+   "right": 701,
    "libraryNodeId": "ANpLPWLAKv6Yv7KqF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16121,8 +16121,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "3iYNQwNyBzxpCLCLN",
-   "left": 699,
-   "right": 702,
+   "left": 697,
+   "right": 700,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16140,8 +16140,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PCQkTd6A4ev5ZTWTE",
-   "left": 700,
-   "right": 701,
+   "left": 698,
+   "right": 699,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16223,8 +16223,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 707,
-   "right": 726,
+   "left": 705,
+   "right": 724,
    "libraryNodeId": "k6fB5es73JtFw93y5",
    "_id": "xciG9rEB4GSeXtCzR"
   },
@@ -16261,8 +16261,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xciG9rEB4GSeXtCzR",
-   "left": 708,
-   "right": 725,
+   "left": 706,
+   "right": 723,
    "libraryNodeId": "42BCh7uxs2M83Dbs2",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16278,8 +16278,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "fTFYzjQor9AkQrp7m",
-   "left": 709,
-   "right": 724,
+   "left": 707,
+   "right": 722,
    "libraryNodeId": "ywAJuCZ8rRAm2w4h3",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16303,8 +16303,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "vk3Axu6C7M3PX6Nio",
-   "left": 710,
-   "right": 723,
+   "left": 708,
+   "right": 721,
    "libraryNodeId": "ofCcpcXGQkiZZ6tG8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16340,8 +16340,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 711,
-   "right": 714,
+   "left": 709,
+   "right": 712,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16359,8 +16359,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "82SHJ8tNy88KCfpJk",
-   "left": 712,
-   "right": 713,
+   "left": 710,
+   "right": 711,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16393,8 +16393,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 715,
-   "right": 720,
+   "left": 713,
+   "right": 718,
    "libraryNodeId": "gmkAmajb7QDjff2zj",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16413,8 +16413,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jDdtnQyjLkTa2Xg3H",
-   "left": 716,
-   "right": 717,
+   "left": 714,
+   "right": 715,
    "libraryNodeId": "HfSyEudRhCQKL7QcN",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16433,8 +16433,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jDdtnQyjLkTa2Xg3H",
-   "left": 718,
-   "right": 719,
+   "left": 716,
+   "right": 717,
    "libraryNodeId": "YwKhmoh8XvEC4EZaj",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16477,12 +16477,72 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 721,
-   "right": 722,
+   "left": 719,
+   "right": 720,
    "libraryNodeId": "kZp6cyN66BC6QN9dm",
    "deactivatedByAncestor": true,
    "inactive": true,
    "_id": "PQ284Ys5KMcjtHZPS"
+  },
+  {
+   "actionType": "action",
+   "castWithoutSpellSlots": false,
+   "castingTime": "Action",
+   "concentration": false,
+   "duration": "1 hour",
+   "fillSlots": true,
+   "icon": {
+    "name": "wax-tablet",
+    "shape": "M436.992 30.271l-94.19 3.489-35.874 39.347-23.596-34.214-187.894.859-5.778 252.535 52.742 48.498 114.059 1.383-.219 17.996-94.004-1.139 13.25 12.184 160.268 16.852 54.121-3.733 1.238 17.955-45.183 3.117-2.606 25.493 94.756 24.796-.512-200.06-28.111-12.621 28.004-29.17-.47-183.567zM280.85 96.351l.166 17.997-152.407 1.406-.166-17.998 152.407-1.404zm120.046 0l.27 17.997-94.113 1.404-.268-17.996 94.111-1.404zm-2.91 38.631l.473 17.993-53.377 1.404-.475-17.992 53.38-1.405zm-77.822.7l.2 17.998-191.036 2.105-.2-17.996 191.036-2.107zm-188.678 41.44l42.139.7-.299 17.996-42.14-.703.3-17.994zm262.317 0l.41 17.993-153.81 3.512-.41-17.994 153.81-3.512zm-198.555 2.105h21.773v17.998h-21.773v-17.998zm86.305 37.222l.164 17.998-153.81 1.405-.165-17.997 153.81-1.406zm24.664 0h89.898v17.998h-89.898V216.45zm-44.854 44.95l132.74 1.406-.19 17.996-132.741-1.405.191-17.998zm-133.539.703H243.71V280.1H127.824v-17.998zm32.81 40.736l.4 17.994-31.604.703-.4-17.994 31.605-.703zm233.735.006l.684 17.984-55.485 2.108-.683-17.987 55.484-2.105zm-68.53 2.802l.085 17.999-151.703.7-.084-17.997 151.703-.702zm-234.083 13.02l-.35 21.574 64.11 57.606 5.1-15.864-68.86-63.316zm302.139 24.906l.228 17.996-110.266 1.407-.23-17.998 110.268-1.405zM177.11 389.477l-5.195 16.162 154.508 13.613 1.424-13.926-150.737-15.85zm158.977 58.127l-4.574 15.039 106.638 26.703c.27-5.17.572-10.058.877-14.805l-102.941-26.937z"
+   },
+   "level": 1,
+   "libraryTags": [
+    "spellLevel1",
+    "ritual",
+    "bardSpell",
+    "sorcererSpell",
+    "warlockSpell",
+    "wizardSpell",
+    "divinationSpell",
+    "LoV",
+    "comprehendLanguagesSpell",
+    "knowledgeClericSpell"
+   ],
+   "material": "a pinch of soot and salt",
+   "name": "Comprehend Languages",
+   "prepared": true,
+   "range": "Self",
+   "resources": {
+    "itemsConsumed": [],
+    "attributesConsumed": []
+   },
+   "ritual": true,
+   "school": "divination",
+   "searchable": true,
+   "slotFillerCondition": "showPHB2024",
+   "slotFillerConditionNote": "Requires Player's Handbook (2024) Source",
+   "somatic": true,
+   "summary": {
+    "text": "For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn't decode symbols or secret messages.",
+    "value": "For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn't decode symbols or secret messages.",
+    "hash": 4984144854278996,
+    "inlineCalculations": []
+   },
+   "tags": [
+    "comprehendLanguages"
+   ],
+   "target": "singleTarget",
+   "type": "spell",
+   "verbal": true,
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "qrLM86nq7SZrywyka",
+   "left": 725,
+   "right": 726,
+   "libraryNodeId": "azphkDb9AiqpiFRCp",
+   "_id": "MJgcFNfYEdsqBcM9s"
   },
   {
    "description": {
