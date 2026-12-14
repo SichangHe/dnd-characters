@@ -21,8 +21,8 @@
     "milestoneLevels": 5
    },
    "propCount": 521,
-   "computeVersion": "21b15d94",
-   "lastComputedAt": "2026-12-14T17:15:27.894Z",
+   "computeVersion": "e3190da2",
+   "lastComputedAt": "2026-12-14T17:20:15.170Z",
    "_id": "rKXQHswxHph7zbQ4J"
   }
  ],
@@ -63,7 +63,7 @@
    "spaceLeft": 0,
    "totalFilled": 1,
    "left": 1,
-   "right": 1036,
+   "right": 1002,
    "root": {
     "collection": "creatures",
     "id": "rKXQHswxHph7zbQ4J"
@@ -103,7 +103,7 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "left": 2,
-   "right": 1035,
+   "right": 1001,
    "libraryNodeId": "QHm2JLhrEywQ4EhDa",
    "parentId": "696ZRTaAHhna96xH5",
    "_id": "NJ767nQd5AvJ6eebC"
@@ -6415,13 +6415,13 @@
      "operator": ">"
     },
     "parseError": null,
-    "errors": [],
     "valueNode": {
      "parseType": "constant",
      "valueType": "boolean",
-     "value": false
+     "value": true
     },
-    "value": false
+    "value": true,
+    "errors": []
    },
    "extraTags": [],
    "name": "Two Weapon Fighting",
@@ -6440,8 +6440,6 @@
    "left": 289,
    "right": 290,
    "libraryNodeId": "4sqcYHRBWDhz7nkZx",
-   "deactivatedBySelf": true,
-   "inactive": true,
    "_id": "ZqysqZSxAhgZZjSBq"
   },
   {
@@ -10171,7 +10169,7 @@
    },
    "parentId": "NJ767nQd5AvJ6eebC",
    "left": 465,
-   "right": 1016,
+   "right": 982,
    "libraryNodeId": "ibZ6TsQ5noTYtJrBb",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -10216,7 +10214,7 @@
    },
    "parentId": "h2C2FbrJGsGf7wBj9",
    "left": 466,
-   "right": 1015,
+   "right": 981,
    "libraryNodeId": "Kt3yfSrzfRFwd4YCc",
    "_id": "g29pT5sAuzry9Qrpi"
   },
@@ -10279,7 +10277,7 @@
    },
    "parentId": "g29pT5sAuzry9Qrpi",
    "left": 467,
-   "right": 1010,
+   "right": 976,
    "libraryNodeId": "oLSuGSupaqeQkhCrk",
    "level": 5,
    "_id": "xrJFfgXPtQqcd2Tzr"
@@ -10306,7 +10304,7 @@
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
    "left": 468,
-   "right": 847,
+   "right": 813,
    "libraryNodeId": "YviEiwNw9Goafh98p",
    "_id": "kyqNrLATEqDTW59gM"
   },
@@ -11201,7 +11199,7 @@
    },
    "parentId": "kyqNrLATEqDTW59gM",
    "left": 515,
-   "right": 614,
+   "right": 580,
    "libraryNodeId": "p3GwS47CxiztifvZ2",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -11234,863 +11232,9 @@
    },
    "parentId": "i8unWr6pBsJLHsXjh",
    "left": 516,
-   "right": 613,
+   "right": 579,
    "libraryNodeId": "PHFYhxyt4CE8gAX5N",
    "_id": "JhGL3w6nABLtGMjag"
-  },
-  {
-   "color": "#757575",
-   "description": {
-    "text": "1d4 piercing\n- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
-    "value": "1d4 piercing\n- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
-    "hash": 4422498798296390,
-    "inlineCalculations": []
-   },
-   "equipped": false,
-   "fillSlots": false,
-   "icon": {
-    "name": "broad-dagger",
-    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
-   },
-   "libraryTags": [
-    "simple weapon",
-    "melee weapon",
-    "mundane",
-    "dagger",
-    "LoV"
-   ],
-   "name": "Dagger",
-   "plural": "Daggers",
-   "quantity": 2,
-   "searchable": false,
-   "showIncrement": true,
-   "slotFillerCondition": "showPHB2024",
-   "slotFillerConditionNote": "Requires Player's Handbook (2024) Source",
-   "tags": [
-    "simple weapon",
-    "melee weapon",
-    "mundane",
-    "dagger",
-    "LoV",
-    "weapon"
-   ],
-   "type": "item",
-   "value": 2,
-   "weight": 1,
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "JhGL3w6nABLtGMjag",
-   "left": 517,
-   "right": 550,
-   "libraryNodeId": "KvTXiYfLaESPszpNp",
-   "_id": "gW28W4aStWBKsw5t4"
-  },
-  {
-   "attributeType": "utility",
-   "baseValue": {
-    "calculation": "0",
-    "_key": "baseValue",
-    "type": "_calculation",
-    "hash": 3136312542826423,
-    "parseNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "parseError": null,
-    "errors": [],
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "value": 0
-   },
-   "name": "Weapons Equipped",
-   "tags": [],
-   "type": "attribute",
-   "variableName": "weaponsEquipped",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "gW28W4aStWBKsw5t4",
-   "left": 518,
-   "right": 521,
-   "libraryNodeId": "zhGWfx8tMKyMxGNNf",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "total": 0,
-   "value": 0,
-   "_id": "9TQ79AqMFruaZ6mpH"
-  },
-  {
-   "amount": {
-    "calculation": "#item.quantity",
-    "_key": "amount",
-    "type": "_calculation",
-    "hash": 6704438636654495,
-    "parseNode": {
-     "parseType": "accessor",
-     "name": "#item",
-     "path": [
-      "quantity"
-     ]
-    },
-    "parseError": null,
-    "errors": [],
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 2
-    },
-    "value": 2
-   },
-   "name": "Weapon Equipped",
-   "operation": "add",
-   "stats": [
-    "weaponsEquipped"
-   ],
-   "tags": [],
-   "type": "effect",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "9TQ79AqMFruaZ6mpH",
-   "left": 519,
-   "right": 520,
-   "libraryNodeId": "e3wjcaq3eiorxTZ8c",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "tC2QNg2wgHYAR8WzS"
-  },
-  {
-   "groupStats": true,
-   "hideStatsGroup": true,
-   "location": "start",
-   "tab": "actions",
-   "tags": [],
-   "type": "folder",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "gW28W4aStWBKsw5t4",
-   "left": 522,
-   "right": 549,
-   "libraryNodeId": "dvN2K6mooEEEpLenM",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "5gJKrWXboHbscX86Z"
-  },
-  {
-   "description": {
-    "text": "- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
-    "value": "- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
-    "hash": 4780868246907752,
-    "inlineCalculations": []
-   },
-   "name": "Dagger",
-   "summary": {
-    "text": "Finesse, Light, Thrown (20/60 ft.)\nMastery: Nick",
-    "value": "Finesse, Light, Thrown (20/60 ft.)\nMastery: Nick",
-    "hash": 4444419372449137,
-    "inlineCalculations": []
-   },
-   "tags": [],
-   "type": "feature",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "5gJKrWXboHbscX86Z",
-   "left": 523,
-   "right": 524,
-   "libraryNodeId": "eLi5TDSsh53o4sCcM",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "Byro7Lbvg6y3ZW8Kx"
-  },
-  {
-   "actionType": "attack",
-   "attackRoll": {
-    "calculation": "0",
-    "_key": "attackRoll",
-    "type": "_calculation",
-    "hash": 3136312542826423,
-    "parseNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 4
-    },
-    "unaffected": 0,
-    "proficiencyBonus": 3,
-    "value": 4,
-    "errors": [],
-    "effectIds": [
-     "3SaoYAWaX23FCvzmL"
-    ],
-    "proficiencyIds": [
-     "ZMQJuTGQSSXifJXtw"
-    ],
-    "proficiency": 1
-   },
-   "fillSlots": false,
-   "icon": {
-    "name": "broad-dagger",
-    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
-   },
-   "libraryTags": [],
-   "name": "Dagger",
-   "resources": {
-    "itemsConsumed": [],
-    "attributesConsumed": []
-   },
-   "searchable": false,
-   "tags": [
-    "attack",
-    "meleeAttack",
-    "finesseAttack",
-    "oneHandedAttack",
-    "weaponAttack",
-    "daggerWeapon",
-    "simpleWeapon"
-   ],
-   "target": "singleTarget",
-   "type": "action",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "5gJKrWXboHbscX86Z",
-   "left": 525,
-   "right": 530,
-   "libraryNodeId": "rrF6w5BgPWXQbZchB",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "9rAxuBYowWNrJ66ZP"
-  },
-  {
-   "branchType": "hit",
-   "tags": [],
-   "type": "branch",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "9rAxuBYowWNrJ66ZP",
-   "left": 526,
-   "right": 529,
-   "libraryNodeId": "BNZBdRgwJwKikQYqt",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "WKDbWjr7Y9CNXq6qt"
-  },
-  {
-   "amount": {
-    "calculation": "1d4",
-    "_key": "amount",
-    "type": "_calculation",
-    "hash": 5702001471546365,
-    "parseNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "operator",
-     "left": {
-      "parseType": "roll",
-      "left": {
-       "parseType": "constant",
-       "valueType": "number",
-       "value": 1
-      },
-      "right": {
-       "parseType": "constant",
-       "valueType": "number",
-       "value": 4
-      }
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "operator": "+"
-    },
-    "unaffected": "d4",
-    "value": "d4 + 1",
-    "errors": [],
-    "effectIds": [
-     "n6mXetQavah3MMpc8"
-    ]
-   },
-   "damageType": "piercing",
-   "fillSlots": false,
-   "libraryTags": [],
-   "searchable": false,
-   "tags": [
-    "damage",
-    "finesseDamage",
-    "oneHandedDamage",
-    "meleeDamage",
-    "weaponDamage",
-    "D4DamageRoll"
-   ],
-   "target": "target",
-   "type": "damage",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "WKDbWjr7Y9CNXq6qt",
-   "left": 527,
-   "right": 528,
-   "libraryNodeId": "y7RM6Q4E7J9BrKkMB",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "4waRRTh5W8oXdBbgj"
-  },
-  {
-   "actionType": "attack",
-   "attackRoll": {
-    "calculation": "0",
-    "_key": "attackRoll",
-    "type": "_calculation",
-    "hash": 3136312542826423,
-    "parseNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 4
-    },
-    "unaffected": 0,
-    "proficiencyBonus": 3,
-    "value": 4,
-    "errors": [],
-    "effectIds": [
-     "3SaoYAWaX23FCvzmL"
-    ],
-    "proficiencyIds": [
-     "ZMQJuTGQSSXifJXtw"
-    ],
-    "proficiency": 1
-   },
-   "fillSlots": false,
-   "icon": {
-    "name": "broad-dagger",
-    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
-   },
-   "libraryTags": [],
-   "name": "Dagger (Throwing)",
-   "resources": {
-    "itemsConsumed": [
-     {
-      "_id": "gTpGAKakSm9W7xEhe",
-      "tag": "dagger",
-      "quantity": {
-       "calculation": "1",
-       "_key": "resources.itemsConsumed[0].quantity",
-       "type": "_calculation",
-       "hash": 1485272252048968,
-       "parseNode": {
-        "parseType": "constant",
-        "valueType": "number",
-        "value": 1
-       },
-       "parseError": null,
-       "errors": [],
-       "valueNode": {
-        "parseType": "constant",
-        "valueType": "number",
-        "value": 1
-       },
-       "value": 1
-      }
-     }
-    ],
-    "attributesConsumed": []
-   },
-   "searchable": false,
-   "summary": {
-    "text": "Range (20/60 ft.)",
-    "value": "Range (20/60 ft.)",
-    "hash": 4361636177354786,
-    "inlineCalculations": []
-   },
-   "tags": [
-    "attack",
-    "finesseAttack",
-    "oneHandedAttack",
-    "weaponAttack",
-    "daggerWeapon",
-    "simpleWeapon",
-    "thrownAttack"
-   ],
-   "target": "singleTarget",
-   "type": "action",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "5gJKrWXboHbscX86Z",
-   "left": 531,
-   "right": 536,
-   "libraryNodeId": "SmGBrvWdSA4rkkkFD",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "insufficientResources": true,
-   "_id": "Po3dPbHguuKLZRA5g"
-  },
-  {
-   "branchType": "hit",
-   "tags": [],
-   "type": "branch",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "Po3dPbHguuKLZRA5g",
-   "left": 532,
-   "right": 535,
-   "libraryNodeId": "WvCFidYsqZbvCyRi5",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "hm9cSBneTGigFXYCc"
-  },
-  {
-   "amount": {
-    "calculation": "1d4",
-    "_key": "amount",
-    "type": "_calculation",
-    "hash": 5702001471546365,
-    "parseNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "operator",
-     "left": {
-      "parseType": "roll",
-      "left": {
-       "parseType": "constant",
-       "valueType": "number",
-       "value": 1
-      },
-      "right": {
-       "parseType": "constant",
-       "valueType": "number",
-       "value": 4
-      }
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "operator": "+"
-    },
-    "unaffected": "d4",
-    "value": "d4 + 1",
-    "errors": [],
-    "effectIds": [
-     "n6mXetQavah3MMpc8"
-    ]
-   },
-   "damageType": "piercing",
-   "fillSlots": false,
-   "libraryTags": [],
-   "searchable": false,
-   "tags": [
-    "thrownDamage",
-    "damage",
-    "finesseDamage",
-    "oneHandedDamage",
-    "weaponDamage",
-    "D4DamageRoll"
-   ],
-   "target": "target",
-   "type": "damage",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "hm9cSBneTGigFXYCc",
-   "left": 533,
-   "right": 534,
-   "libraryNodeId": "exPEiuTfBtWurDyte",
-   "deactivatedByAncestor": true,
-   "inactive": true,
-   "_id": "wQYK4GvjfbMg323Bs"
-  },
-  {
-   "actionType": "bonus",
-   "attackRoll": {
-    "calculation": "0",
-    "_key": "attackRoll",
-    "type": "_calculation",
-    "hash": 3136312542826423,
-    "parseNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 4
-    },
-    "unaffected": 0,
-    "proficiencyBonus": 3,
-    "value": 4,
-    "errors": [],
-    "effectIds": [
-     "3SaoYAWaX23FCvzmL"
-    ],
-    "proficiencyIds": [
-     "ZMQJuTGQSSXifJXtw"
-    ],
-    "proficiency": 1
-   },
-   "fillSlots": false,
-   "icon": {
-    "name": "broad-dagger",
-    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
-   },
-   "libraryTags": [],
-   "name": "Dagger (Two Weapon Fighting)",
-   "resources": {
-    "itemsConsumed": [],
-    "attributesConsumed": []
-   },
-   "searchable": false,
-   "tags": [
-    "attack",
-    "meleeAttack",
-    "finesseAttack",
-    "weaponAttack",
-    "daggerWeapon",
-    "simpleWeapon",
-    "lightWeapon",
-    "offHandAttack",
-    "oneHandedAttack"
-   ],
-   "target": "singleTarget",
-   "type": "action",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "5gJKrWXboHbscX86Z",
-   "left": 537,
-   "right": 542,
-   "libraryNodeId": "36YpdkDz48eLR2qtd",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "_id": "uiopKxuoCsdysPRpv"
-  },
-  {
-   "branchType": "hit",
-   "tags": [],
-   "type": "branch",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "uiopKxuoCsdysPRpv",
-   "left": 538,
-   "right": 541,
-   "libraryNodeId": "P5MiFTuAzb6vbsjHn",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "_id": "XweqFFrEFsK4uKvpB"
-  },
-  {
-   "amount": {
-    "calculation": "1d4",
-    "_key": "amount",
-    "type": "_calculation",
-    "hash": 5702001471546365,
-    "parseNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "parseError": null,
-    "errors": [],
-    "valueNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "value": "d4"
-   },
-   "damageType": "piercing",
-   "fillSlots": false,
-   "libraryTags": [],
-   "searchable": false,
-   "tags": [
-    "meleeDamage",
-    "damage",
-    "offHandDamage",
-    "finesseDamage",
-    "oneHandedDamage",
-    "weaponDamage",
-    "D4DamageRoll"
-   ],
-   "target": "target",
-   "type": "damage",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "XweqFFrEFsK4uKvpB",
-   "left": 539,
-   "right": 540,
-   "libraryNodeId": "3KRX4wxqpXoduydJu",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "_id": "vdaCkZFaM39Y3BL2D"
-  },
-  {
-   "actionType": "bonus",
-   "attackRoll": {
-    "calculation": "0",
-    "_key": "attackRoll",
-    "type": "_calculation",
-    "hash": 3136312542826423,
-    "parseNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 0
-    },
-    "parseError": null,
-    "valueNode": {
-     "parseType": "constant",
-     "valueType": "number",
-     "value": 4
-    },
-    "unaffected": 0,
-    "proficiencyBonus": 3,
-    "value": 4,
-    "errors": [],
-    "effectIds": [
-     "3SaoYAWaX23FCvzmL"
-    ],
-    "proficiencyIds": [
-     "ZMQJuTGQSSXifJXtw"
-    ],
-    "proficiency": 1
-   },
-   "fillSlots": false,
-   "icon": {
-    "name": "broad-dagger",
-    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
-   },
-   "libraryTags": [],
-   "name": "Dagger (Throwing, Two Weapon Fighting)",
-   "resources": {
-    "itemsConsumed": [
-     {
-      "_id": "fLHvngcxgdXEZrqgQ",
-      "tag": "dagger",
-      "quantity": {
-       "calculation": "1",
-       "_key": "resources.itemsConsumed[0].quantity",
-       "type": "_calculation",
-       "hash": 1485272252048968,
-       "parseNode": {
-        "parseType": "constant",
-        "valueType": "number",
-        "value": 1
-       },
-       "parseError": null,
-       "errors": [],
-       "valueNode": {
-        "parseType": "constant",
-        "valueType": "number",
-        "value": 1
-       },
-       "value": 1
-      }
-     }
-    ],
-    "attributesConsumed": []
-   },
-   "searchable": false,
-   "summary": {
-    "text": "Range (20/60 ft.)",
-    "value": "Range (20/60 ft.)",
-    "hash": 4361636177354786,
-    "inlineCalculations": []
-   },
-   "tags": [
-    "attack",
-    "finesseAttack",
-    "oneHandedAttack",
-    "weaponAttack",
-    "daggerWeapon",
-    "simpleWeapon",
-    "thrownAttack",
-    "offHandAttack",
-    "lightWeapon"
-   ],
-   "target": "singleTarget",
-   "type": "action",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "5gJKrWXboHbscX86Z",
-   "left": 543,
-   "right": 548,
-   "libraryNodeId": "PdmBdctk7TcPGiQYr",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "insufficientResources": true,
-   "_id": "Qp42pHYRhHENKiAHf"
-  },
-  {
-   "branchType": "hit",
-   "tags": [],
-   "type": "branch",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "Qp42pHYRhHENKiAHf",
-   "left": 544,
-   "right": 547,
-   "libraryNodeId": "9AeoejKvx3bHvnzbs",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "_id": "hz6vGABcMv4SS5gwd"
-  },
-  {
-   "amount": {
-    "calculation": "1d4",
-    "_key": "amount",
-    "type": "_calculation",
-    "hash": 5702001471546365,
-    "parseNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "parseError": null,
-    "errors": [],
-    "valueNode": {
-     "parseType": "roll",
-     "left": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 1
-     },
-     "right": {
-      "parseType": "constant",
-      "valueType": "number",
-      "value": 4
-     }
-    },
-    "value": "d4"
-   },
-   "damageType": "piercing",
-   "fillSlots": false,
-   "libraryTags": [],
-   "searchable": false,
-   "tags": [
-    "thrownDamage",
-    "damage",
-    "finesseDamage",
-    "oneHandedDamage",
-    "weaponDamage",
-    "D4DamageRoll",
-    "offHandDamage"
-   ],
-   "target": "target",
-   "type": "damage",
-   "root": {
-    "collection": "creatures",
-    "id": "rKXQHswxHph7zbQ4J"
-   },
-   "parentId": "hz6vGABcMv4SS5gwd",
-   "left": 545,
-   "right": 546,
-   "libraryNodeId": "2kwbjAvquj9HpQGMr",
-   "deactivatedByAncestor": true,
-   "deactivatedByToggle": true,
-   "deactivatingToggleId": "ZqysqZSxAhgZZjSBq",
-   "inactive": true,
-   "_id": "fkaH2hvDTuWGoQBuW"
   },
   {
    "extraTags": [],
@@ -12127,8 +11271,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 551,
-   "right": 554,
+   "left": 517,
+   "right": 520,
    "libraryNodeId": "BkjsZ5aWj5aBM3fZn",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -12174,8 +11318,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4vW6sJ3iwm5ZQzMQ7",
-   "left": 552,
-   "right": 553,
+   "left": 518,
+   "right": 519,
    "libraryNodeId": "DW3taPcC4vJMkbckP",
    "_id": "HApYfGFu2qLsscKuw"
   },
@@ -12192,8 +11336,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 555,
-   "right": 564,
+   "left": 521,
+   "right": 530,
    "libraryNodeId": "wpRNaPDZBfvdZZ7dj",
    "carriedValue": 19,
    "carriedWeight": 0.38,
@@ -12228,8 +11372,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 556,
-   "right": 557,
+   "left": 522,
+   "right": 523,
    "libraryNodeId": "Pa798FReb4ZZYsqBr",
    "_id": "RJ8pybQgD4zRYWJZc"
   },
@@ -12260,8 +11404,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 558,
-   "right": 559,
+   "left": 524,
+   "right": 525,
    "libraryNodeId": "T8P9r83xptm4WhoPu",
    "_id": "R4HTt94JAvR4xq4k4"
   },
@@ -12292,8 +11436,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 560,
-   "right": 561,
+   "left": 526,
+   "right": 527,
    "libraryNodeId": "Yfnf9tKuERHC83d2s",
    "_id": "gtYnESiv5rMiaJHT2"
   },
@@ -12324,8 +11468,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gdPCyavDW7nXQ6kBn",
-   "left": 562,
-   "right": 563,
+   "left": 528,
+   "right": 529,
    "libraryNodeId": "u4fRn94ZHQpuocye9",
    "_id": "NaN64xBix2c5sLFJC"
   },
@@ -12369,8 +11513,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 565,
-   "right": 574,
+   "left": 531,
+   "right": 540,
    "libraryNodeId": "QxDdXjvXbqvjxdCWv",
    "_id": "nmKWHefZNvGX7P9SG"
   },
@@ -12418,8 +11562,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 566,
-   "right": 567,
+   "left": 532,
+   "right": 533,
    "libraryNodeId": "sEkNiAahpRLBz4g6d",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12459,8 +11603,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 568,
-   "right": 571,
+   "left": 534,
+   "right": 537,
    "libraryNodeId": "FeeKrzH7dKXYgd2ms",
    "deactivatedByAncestor": true,
    "deactivatedBySelf": true,
@@ -12484,8 +11628,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ThRHDDXEpNXruZMc5",
-   "left": 569,
-   "right": 570,
+   "left": 535,
+   "right": 536,
    "libraryNodeId": "J86KqwXdxn5WTWtu9",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12504,8 +11648,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nmKWHefZNvGX7P9SG",
-   "left": 572,
-   "right": 573,
+   "left": 538,
+   "right": 539,
    "libraryNodeId": "uxZ2MaxF8swhZHXXk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12542,8 +11686,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "JhGL3w6nABLtGMjag",
-   "left": 575,
-   "right": 612,
+   "left": 541,
+   "right": 578,
    "libraryNodeId": "aAA8a45TFwZ2mtuNs",
    "_id": "nrxEKQWseShod2HGC"
   },
@@ -12583,8 +11727,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 576,
-   "right": 579,
+   "left": 542,
+   "right": 545,
    "libraryNodeId": "CdRPdogmXvBDmxzLK",
    "_id": "A26L39qjJhcYf2sYw"
   },
@@ -12605,8 +11749,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "A26L39qjJhcYf2sYw",
-   "left": 577,
-   "right": 578,
+   "left": 543,
+   "right": 544,
    "libraryNodeId": "K4GAZkyuKuToikDky",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12650,8 +11794,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 580,
-   "right": 581,
+   "left": 546,
+   "right": 547,
    "libraryNodeId": "wfsHa5j4dw4TL47oN",
    "_id": "Ht4RRkFoEah7Rj3Qa"
   },
@@ -12690,8 +11834,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 582,
-   "right": 585,
+   "left": 548,
+   "right": 551,
    "libraryNodeId": "3jkthvE58rsKjE2yB",
    "_id": "CGxMYGhr5yQz7pwdN"
   },
@@ -12723,8 +11867,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "CGxMYGhr5yQz7pwdN",
-   "left": 583,
-   "right": 584,
+   "left": 549,
+   "right": 550,
    "libraryNodeId": "Ai7tRwYPTwjF22Gn4",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12766,8 +11910,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 586,
-   "right": 587,
+   "left": 552,
+   "right": 553,
    "libraryNodeId": "4CuqtKjzPTiJACu7E",
    "_id": "Mr5DL4hzoguZJ3JxB"
   },
@@ -12808,8 +11952,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 588,
-   "right": 589,
+   "left": 554,
+   "right": 555,
    "libraryNodeId": "AaFjNByJaWn7qCjxu",
    "_id": "86SecL9TqMaeiXoZD"
   },
@@ -12849,8 +11993,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 590,
-   "right": 593,
+   "left": 556,
+   "right": 559,
    "libraryNodeId": "pM57F4DwCPPa2aMWu",
    "_id": "dzjrspcbFhmosADeY"
   },
@@ -12871,8 +12015,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "dzjrspcbFhmosADeY",
-   "left": 591,
-   "right": 592,
+   "left": 557,
+   "right": 558,
    "libraryNodeId": "SyhmHXqNhCzDQy9fi",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -12916,8 +12060,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 594,
-   "right": 597,
+   "left": 560,
+   "right": 563,
    "libraryNodeId": "vghxpw7Y7pciRteRq",
    "_id": "CQh6Fqzij9549mA3d"
   },
@@ -12935,8 +12079,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "CQh6Fqzij9549mA3d",
-   "left": 595,
-   "right": 596,
+   "left": 561,
+   "right": 562,
    "libraryNodeId": "m9ejvy5j2Ca5T7oHX",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13021,8 +12165,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 598,
-   "right": 609,
+   "left": 564,
+   "right": 575,
    "libraryNodeId": "AeAFwKTtsEGhFNyMM",
    "_id": "sWzDJGFREZvs7XyGb"
   },
@@ -13115,8 +12259,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sWzDJGFREZvs7XyGb",
-   "left": 599,
-   "right": 606,
+   "left": 565,
+   "right": 572,
    "libraryNodeId": "4ba6iruz4NAJ3TWiH",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13172,8 +12316,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gBWn86jjYmvXGt6jg",
-   "left": 600,
-   "right": 605,
+   "left": 566,
+   "right": 571,
    "libraryNodeId": "crqGXBQpJGWFBShf8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13188,8 +12332,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "aMKDJt85dPTZyvhs6",
-   "left": 601,
-   "right": 604,
+   "left": 567,
+   "right": 570,
    "libraryNodeId": "JPmusad4jpTB8wyut",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13211,8 +12355,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "iaY9rCkXW2M9eZH5p",
-   "left": 602,
-   "right": 603,
+   "left": 568,
+   "right": 569,
    "libraryNodeId": "SYyrwDwzDyQCrdvap",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13270,8 +12414,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sWzDJGFREZvs7XyGb",
-   "left": 607,
-   "right": 608,
+   "left": 573,
+   "right": 574,
    "libraryNodeId": "2rb47GZBBmpAi3dfG",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -13315,8 +12459,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nrxEKQWseShod2HGC",
-   "left": 610,
-   "right": 611,
+   "left": 576,
+   "right": 577,
    "libraryNodeId": "ZschmDRxDN4AqSzB3",
    "_id": "4iYd7pAr5K5rMMN2b"
   },
@@ -13343,8 +12487,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 615,
-   "right": 838,
+   "left": 581,
+   "right": 804,
    "libraryNodeId": "Kc5kaFaLdrBvTBzmG",
    "_id": "x9SMksrJNbzLSBmsN"
   },
@@ -13719,8 +12863,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "x9SMksrJNbzLSBmsN",
-   "left": 616,
-   "right": 773,
+   "left": 582,
+   "right": 739,
    "libraryNodeId": "XQbCwhhQxkxoLjdAf",
    "abilityMod": 5,
    "_id": "aTpGcpbgT8tfAAzxn"
@@ -13739,8 +12883,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "aTpGcpbgT8tfAAzxn",
-   "left": 617,
-   "right": 766,
+   "left": 583,
+   "right": 732,
    "libraryNodeId": "6YfK9hfjMRzh3Qbco",
    "_id": "hqhEa6ke3tJm9d7pi"
   },
@@ -13758,8 +12902,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 618,
-   "right": 619,
+   "left": 584,
+   "right": 585,
    "libraryNodeId": "SToH9REgijp2rkyid",
    "_id": "tn9qHJgbNcQnW9Krj"
   },
@@ -13931,8 +13075,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 620,
-   "right": 645,
+   "left": 586,
+   "right": 611,
    "libraryNodeId": "wsyqK3rXxtxgDDjiT",
    "spaceLeft": 0,
    "totalFilled": 3,
@@ -14060,8 +13204,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 621,
-   "right": 636,
+   "left": 587,
+   "right": 602,
    "libraryNodeId": "qLNDma7AeEmydBPs2",
    "_id": "nDkq7mg25tr9BX4nb"
   },
@@ -14162,8 +13306,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nDkq7mg25tr9BX4nb",
-   "left": 622,
-   "right": 623,
+   "left": 588,
+   "right": 589,
    "libraryNodeId": "GH235o9otXt53LuJh",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14202,8 +13346,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nDkq7mg25tr9BX4nb",
-   "left": 624,
-   "right": 635,
+   "left": 590,
+   "right": 601,
    "libraryNodeId": "kG5BZgHDvJw5mBcKg",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14219,8 +13363,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DJYPZubdznc9m8EKy",
-   "left": 625,
-   "right": 628,
+   "left": 591,
+   "right": 594,
    "libraryNodeId": "rJuGN6jr869zkhTqS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14264,8 +13408,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "LDsgjqmSJWvXktAgu",
-   "left": 626,
-   "right": 627,
+   "left": 592,
+   "right": 593,
    "libraryNodeId": "ixeNgsi5ht7q8nTdS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14301,8 +13445,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DJYPZubdznc9m8EKy",
-   "left": 629,
-   "right": 634,
+   "left": 595,
+   "right": 600,
    "libraryNodeId": "CmxYXyHsQGWNnxBPf",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14318,8 +13462,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Gqgx6yJ7fraknDtGt",
-   "left": 630,
-   "right": 633,
+   "left": 596,
+   "right": 599,
    "libraryNodeId": "qmoPzBXdaR4wB8ctZ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14377,8 +13521,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bojDkJmd3oodqAQ4f",
-   "left": 631,
-   "right": 632,
+   "left": 597,
+   "right": 598,
    "libraryNodeId": "w6H8sCFeg7arXqMKc",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14555,8 +13699,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 637,
-   "right": 642,
+   "left": 603,
+   "right": 608,
    "libraryNodeId": "BNhLHYLP8DDqunccX",
    "_id": "qvkzSdsE3EbRGFY6J"
   },
@@ -14597,8 +13741,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qvkzSdsE3EbRGFY6J",
-   "left": 638,
-   "right": 641,
+   "left": 604,
+   "right": 607,
    "libraryNodeId": "kBRKAbXMSBte2roZa",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14687,8 +13831,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "AQZ59YhZnad99wizC",
-   "left": 639,
-   "right": 640,
+   "left": 605,
+   "right": 606,
    "libraryNodeId": "N9zv27uozCWGJjHLf",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14745,8 +13889,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ffZ4G3Q7D8rHDEE7k",
-   "left": 643,
-   "right": 644,
+   "left": 609,
+   "right": 610,
    "libraryNodeId": "rQt396DWTiN9AugDc",
    "_id": "aGcFRHLeEbyvuWDp2"
   },
@@ -14789,8 +13933,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 646,
-   "right": 761,
+   "left": 612,
+   "right": 727,
    "libraryNodeId": "WALdfBttEcQKKNQsw",
    "totalFilled": 8,
    "_id": "qrLM86nq7SZrywyka"
@@ -14903,8 +14047,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 647,
-   "right": 656,
+   "left": 613,
+   "right": 622,
    "libraryNodeId": "8c9gPGfQobJ8tRwwC",
    "_id": "HKxcurGf8BkHPCgRY"
   },
@@ -14941,8 +14085,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "HKxcurGf8BkHPCgRY",
-   "left": 648,
-   "right": 655,
+   "left": 614,
+   "right": 621,
    "libraryNodeId": "Ahngcmu2c2hDK5Z6b",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14958,8 +14102,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KPzSk6XpfJNZ33ELM",
-   "left": 649,
-   "right": 654,
+   "left": 615,
+   "right": 620,
    "libraryNodeId": "rHoLiNsqcvQRuEBGW",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -14995,8 +14139,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "5QhMovy5PvxNeuxt7",
-   "left": 650,
-   "right": 653,
+   "left": 616,
+   "right": 619,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15014,8 +14158,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Cahm9sWyGsEZne4rn",
-   "left": 651,
-   "right": 652,
+   "left": 617,
+   "right": 618,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15132,8 +14276,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 657,
-   "right": 666,
+   "left": 623,
+   "right": 632,
    "libraryNodeId": "abADqxHqSQ9qpSvce",
    "_id": "TcgweinDnmTmErkCw"
   },
@@ -15170,8 +14314,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "TcgweinDnmTmErkCw",
-   "left": 658,
-   "right": 665,
+   "left": 624,
+   "right": 631,
    "libraryNodeId": "n3CxoggWEa3EKERsM",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15187,8 +14331,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "L9rjYXpsD44Py7i4X",
-   "left": 659,
-   "right": 664,
+   "left": 625,
+   "right": 630,
    "libraryNodeId": "ipP8djetsWbXZ9WaL",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15224,8 +14368,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "GAxciGjM36NGznuNn",
-   "left": 660,
-   "right": 663,
+   "left": 626,
+   "right": 629,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15243,8 +14387,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "8rbe27CwLRkngySL9",
-   "left": 661,
-   "right": 662,
+   "left": 627,
+   "right": 628,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15367,8 +14511,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 667,
-   "right": 680,
+   "left": 633,
+   "right": 646,
    "libraryNodeId": "drYZ6Ki97fG35aMri",
    "_id": "pZ9NDCveNHLAGoHsS"
   },
@@ -15437,8 +14581,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "pZ9NDCveNHLAGoHsS",
-   "left": 668,
-   "right": 669,
+   "left": 634,
+   "right": 635,
    "libraryNodeId": "YDvstups2q6fiHBj6",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15477,8 +14621,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "pZ9NDCveNHLAGoHsS",
-   "left": 670,
-   "right": 679,
+   "left": 636,
+   "right": 645,
    "libraryNodeId": "2DayMuHELbmqdQdx8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15494,8 +14638,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SvwygBqnaHgo7Exx3",
-   "left": 671,
-   "right": 674,
+   "left": 637,
+   "right": 640,
    "libraryNodeId": "CYWHezad7dG4G4CsD",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15537,8 +14681,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ZJ3Grtx8ZyiiG6dnC",
-   "left": 672,
-   "right": 673,
+   "left": 638,
+   "right": 639,
    "libraryNodeId": "Sh89gCjE45C5zPd4R",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15554,8 +14698,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SvwygBqnaHgo7Exx3",
-   "left": 675,
-   "right": 678,
+   "left": 641,
+   "right": 644,
    "libraryNodeId": "HdJvGz6f2Z2vg8MBe",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15605,8 +14749,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "c4prk2984MsuQmGdF",
-   "left": 676,
-   "right": 677,
+   "left": 642,
+   "right": 643,
    "libraryNodeId": "AHfDQ8AHtekhn4Zku",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15729,8 +14873,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 681,
-   "right": 684,
+   "left": 647,
+   "right": 650,
    "libraryNodeId": "6gF847Lwe8d3fND3a",
    "_id": "N8ZSZrpWacMFME8Ds"
   },
@@ -15820,8 +14964,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "N8ZSZrpWacMFME8Ds",
-   "left": 682,
-   "right": 683,
+   "left": 648,
+   "right": 649,
    "libraryNodeId": "yfk5g9TkeFygB5pS2",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15881,8 +15025,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 685,
-   "right": 714,
+   "left": 651,
+   "right": 680,
    "libraryNodeId": "4FDrphYs6MfWL2Ac4",
    "_id": "cED3MQMTvEfZYPzeG"
   },
@@ -15906,8 +15050,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "cED3MQMTvEfZYPzeG",
-   "left": 686,
-   "right": 713,
+   "left": 652,
+   "right": 679,
    "libraryNodeId": "iuBjgYMngzxaiHsNF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15944,8 +15088,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2csmMPFT26XhZnj4F",
-   "left": 687,
-   "right": 688,
+   "left": 653,
+   "right": 654,
    "libraryNodeId": "N5aGR83mcS3wyGH9t",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15980,8 +15124,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2csmMPFT26XhZnj4F",
-   "left": 689,
-   "right": 712,
+   "left": 655,
+   "right": 678,
    "libraryNodeId": "hxgqj3JBt2MrG6myZ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -15995,8 +15139,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "X7hN3PgDghBJxEeYh",
-   "left": 690,
-   "right": 711,
+   "left": 656,
+   "right": 677,
    "libraryNodeId": "EZMqnNK4DSQHGrFpk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16048,8 +15192,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 691,
-   "right": 692,
+   "left": 657,
+   "right": 658,
    "libraryNodeId": "7vPsKNxTpqjbrB5FJ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16091,8 +15235,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 693,
-   "right": 696,
+   "left": 659,
+   "right": 662,
    "libraryNodeId": "dsCM3K7pcJ6696Dxv",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16144,8 +15288,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ZakR5qgXDBSWd24Rq",
-   "left": 694,
-   "right": 695,
+   "left": 660,
+   "right": 661,
    "libraryNodeId": "Jvmh7esm9rs33TSxc",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16187,8 +15331,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 697,
-   "right": 700,
+   "left": 663,
+   "right": 666,
    "libraryNodeId": "PFNaGbo7Cu3nzRhqD",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16240,8 +15384,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "WkM88hCtmKcZsxA5c",
-   "left": 698,
-   "right": 699,
+   "left": 664,
+   "right": 665,
    "libraryNodeId": "NNGfq52MiyCn2aj6c",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16327,8 +15471,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "nFqtrKqCHiwhA6eX5",
-   "left": 701,
-   "right": 710,
+   "left": 667,
+   "right": 676,
    "libraryNodeId": "Qxh7szyWPw336zeHn",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16343,8 +15487,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 702,
-   "right": 703,
+   "left": 668,
+   "right": 669,
    "libraryNodeId": "xi6tr4aZ3T6Pou9ua",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16381,8 +15525,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 704,
-   "right": 705,
+   "left": 670,
+   "right": 671,
    "libraryNodeId": "tk4skNypnDH67yFby",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16425,8 +15569,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWLnRmR5jBDwA84AG",
-   "left": 706,
-   "right": 709,
+   "left": 672,
+   "right": 675,
    "libraryNodeId": "Pi72hYmm3LTA9Ayen",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16444,8 +15588,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "7iCB5E5kYggZwBKXZ",
-   "left": 707,
-   "right": 708,
+   "left": 673,
+   "right": 674,
    "libraryNodeId": "qarTSL7AfmnA2LZx8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16574,8 +15718,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 715,
-   "right": 728,
+   "left": 681,
+   "right": 694,
    "libraryNodeId": "jkL8yEs9CxsjTi9rJ",
    "_id": "mwxf7xnfPJCrKtSJ2"
   },
@@ -16661,8 +15805,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mwxf7xnfPJCrKtSJ2",
-   "left": 716,
-   "right": 717,
+   "left": 682,
+   "right": 683,
    "libraryNodeId": "YM2awkA7DynXgEACz",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16701,8 +15845,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "mwxf7xnfPJCrKtSJ2",
-   "left": 718,
-   "right": 727,
+   "left": 684,
+   "right": 693,
    "libraryNodeId": "qLjkc6ywE62jYS4dw",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16718,8 +15862,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hYTNTHhQsLYx4yGZb",
-   "left": 719,
-   "right": 722,
+   "left": 685,
+   "right": 688,
    "libraryNodeId": "8vzxnGHNYqdBdR7dS",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16762,8 +15906,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "S8D2gXmZCPN8aNu65",
-   "left": 720,
-   "right": 721,
+   "left": 686,
+   "right": 687,
    "libraryNodeId": "SkmkPZxgALsNZHt9q",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16779,8 +15923,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hYTNTHhQsLYx4yGZb",
-   "left": 723,
-   "right": 726,
+   "left": 689,
+   "right": 692,
    "libraryNodeId": "CCGiX9hAeM7utKgNB",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16837,8 +15981,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "uvEWxiPjz3MiYhsYB",
-   "left": 724,
-   "right": 725,
+   "left": 690,
+   "right": 691,
    "libraryNodeId": "PrnMjHGzdHzRfWhs6",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16918,8 +16062,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 729,
-   "right": 740,
+   "left": 695,
+   "right": 706,
    "libraryNodeId": "ymRy7TjsRwpG88xcC",
    "_id": "cN47eAcCPvtsJQoHG"
   },
@@ -16956,8 +16100,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "cN47eAcCPvtsJQoHG",
-   "left": 730,
-   "right": 739,
+   "left": 696,
+   "right": 705,
    "libraryNodeId": "f66WCcL7jExW3m7m7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16973,8 +16117,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qSNzNXF7tkgyqwaen",
-   "left": 731,
-   "right": 738,
+   "left": 697,
+   "right": 704,
    "libraryNodeId": "xb6unHoDzGFtMhR3E",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -16997,8 +16141,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Gds43QHGTyBGm87gD",
-   "left": 732,
-   "right": 737,
+   "left": 698,
+   "right": 703,
    "libraryNodeId": "ANpLPWLAKv6Yv7KqF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17034,8 +16178,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "3iYNQwNyBzxpCLCLN",
-   "left": 733,
-   "right": 736,
+   "left": 699,
+   "right": 702,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17053,8 +16197,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PCQkTd6A4ev5ZTWTE",
-   "left": 734,
-   "right": 735,
+   "left": 700,
+   "right": 701,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17136,8 +16280,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qrLM86nq7SZrywyka",
-   "left": 741,
-   "right": 760,
+   "left": 707,
+   "right": 726,
    "libraryNodeId": "k6fB5es73JtFw93y5",
    "_id": "xciG9rEB4GSeXtCzR"
   },
@@ -17174,8 +16318,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xciG9rEB4GSeXtCzR",
-   "left": 742,
-   "right": 759,
+   "left": 708,
+   "right": 725,
    "libraryNodeId": "42BCh7uxs2M83Dbs2",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17191,8 +16335,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "fTFYzjQor9AkQrp7m",
-   "left": 743,
-   "right": 758,
+   "left": 709,
+   "right": 724,
    "libraryNodeId": "ywAJuCZ8rRAm2w4h3",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17216,8 +16360,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "vk3Axu6C7M3PX6Nio",
-   "left": 744,
-   "right": 757,
+   "left": 710,
+   "right": 723,
    "libraryNodeId": "ofCcpcXGQkiZZ6tG8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17253,8 +16397,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 745,
-   "right": 748,
+   "left": 711,
+   "right": 714,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17272,8 +16416,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "82SHJ8tNy88KCfpJk",
-   "left": 746,
-   "right": 747,
+   "left": 712,
+   "right": 713,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17306,8 +16450,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 749,
-   "right": 754,
+   "left": 715,
+   "right": 720,
    "libraryNodeId": "gmkAmajb7QDjff2zj",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17326,8 +16470,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jDdtnQyjLkTa2Xg3H",
-   "left": 750,
-   "right": 751,
+   "left": 716,
+   "right": 717,
    "libraryNodeId": "HfSyEudRhCQKL7QcN",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17346,8 +16490,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "jDdtnQyjLkTa2Xg3H",
-   "left": 752,
-   "right": 753,
+   "left": 718,
+   "right": 719,
    "libraryNodeId": "YwKhmoh8XvEC4EZaj",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17390,8 +16534,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bMfNLX6jsqdi2ceuG",
-   "left": 755,
-   "right": 756,
+   "left": 721,
+   "right": 722,
    "libraryNodeId": "kZp6cyN66BC6QN9dm",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17486,8 +16630,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 762,
-   "right": 763,
+   "left": 728,
+   "right": 729,
    "libraryNodeId": "8hng6DrSQMgJnomza",
    "totalFilled": 0,
    "_id": "fwCzGCDJZHDJcD5zf"
@@ -17608,8 +16752,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hqhEa6ke3tJm9d7pi",
-   "left": 764,
-   "right": 765,
+   "left": 730,
+   "right": 731,
    "libraryNodeId": "JjQeCgYWsEPiNTJZ5",
    "spaceLeft": 2,
    "totalFilled": 0,
@@ -17654,8 +16798,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "aTpGcpbgT8tfAAzxn",
-   "left": 767,
-   "right": 772,
+   "left": 733,
+   "right": 738,
    "libraryNodeId": "iQ5gzarvuHqpZ4XHs",
    "_id": "n3ouoPcnDQAFRg2uu"
   },
@@ -17690,8 +16834,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "n3ouoPcnDQAFRg2uu",
-   "left": 768,
-   "right": 771,
+   "left": 734,
+   "right": 737,
    "libraryNodeId": "bNp35QF4DAzkwCjTq",
    "_id": "sC2cae7YPS6JL6DWa"
   },
@@ -17729,8 +16873,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "sC2cae7YPS6JL6DWa",
-   "left": 769,
-   "right": 770,
+   "left": 735,
+   "right": 736,
    "libraryNodeId": "2YsQAuC4cWC27Sft4",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -17793,8 +16937,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "x9SMksrJNbzLSBmsN",
-   "left": 774,
-   "right": 831,
+   "left": 740,
+   "right": 797,
    "libraryNodeId": "2LPofefMY2W8oB3rd",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -17823,8 +16967,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "A8GHzSYCkNxgGp4v2",
-   "left": 775,
-   "right": 830,
+   "left": 741,
+   "right": 796,
    "libraryNodeId": "rCsSanbZpLBxpuQEN",
    "_id": "abTPWYzru5wSmrk6u"
   },
@@ -18036,8 +17180,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "abTPWYzru5wSmrk6u",
-   "left": 776,
-   "right": 819,
+   "left": 742,
+   "right": 785,
    "libraryNodeId": "JShRZNsZdrv96qMCe",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -18068,8 +17212,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "8QNaJtqTcrHcKfiGF",
-   "left": 777,
-   "right": 818,
+   "left": 743,
+   "right": 784,
    "libraryNodeId": "KLLfsQ6tBq9KBSXQL",
    "_id": "ytpNPXSCi6bodgink"
   },
@@ -18083,8 +17227,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ytpNPXSCi6bodgink",
-   "left": 778,
-   "right": 815,
+   "left": 744,
+   "right": 781,
    "libraryNodeId": "CPJAvkG5cjHEmxAmm",
    "_id": "KQiAxfWXGv4XDMx8Z"
   },
@@ -18125,8 +17269,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 779,
-   "right": 782,
+   "left": 745,
+   "right": 748,
    "libraryNodeId": "6SeJr7M2EMwQjfudt",
    "_id": "t7Q38BkLr2HuaQtmK"
   },
@@ -18304,8 +17448,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "t7Q38BkLr2HuaQtmK",
-   "left": 780,
-   "right": 781,
+   "left": 746,
+   "right": 747,
    "libraryNodeId": "f7haWv4SvYhYfKcMD",
    "definitions": [
     {
@@ -18354,8 +17498,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 783,
-   "right": 786,
+   "left": 749,
+   "right": 752,
    "libraryNodeId": "qXCHXxMa7M9iSZ93f",
    "_id": "25L9DGr9DWeNHbQTR"
   },
@@ -18533,8 +17677,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "25L9DGr9DWeNHbQTR",
-   "left": 784,
-   "right": 785,
+   "left": 750,
+   "right": 751,
    "libraryNodeId": "bXuR4Lf3wKPXjr46E",
    "definitions": [
     {
@@ -18583,8 +17727,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 787,
-   "right": 790,
+   "left": 753,
+   "right": 756,
    "libraryNodeId": "uEANkftd2bCXSxZDt",
    "_id": "oRrMdiWB8Ft2yJdEd"
   },
@@ -18762,8 +17906,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "oRrMdiWB8Ft2yJdEd",
-   "left": 788,
-   "right": 789,
+   "left": 754,
+   "right": 755,
    "libraryNodeId": "T9mntkGYbD59gxE5f",
    "definitions": [
     {
@@ -18812,8 +17956,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 791,
-   "right": 794,
+   "left": 757,
+   "right": 760,
    "libraryNodeId": "8ePWMiQbRWKtPwDAL",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -18993,8 +18137,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "8zaAy4LiiPsP3dz4t",
-   "left": 792,
-   "right": 793,
+   "left": 758,
+   "right": 759,
    "libraryNodeId": "zgKkeAWPrTTbAe7Zg",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "8zaAy4LiiPsP3dz4t",
@@ -19040,8 +18184,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 795,
-   "right": 798,
+   "left": 761,
+   "right": 764,
    "libraryNodeId": "qoAveSpFw8nvJr7yz",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -19221,8 +18365,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gcokcRDXPKD4yi6RH",
-   "left": 796,
-   "right": 797,
+   "left": 762,
+   "right": 763,
    "libraryNodeId": "HSnddRjrSn9XE5ksg",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "gcokcRDXPKD4yi6RH",
@@ -19268,8 +18412,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 799,
-   "right": 802,
+   "left": 765,
+   "right": 768,
    "libraryNodeId": "JxoNiJAHz4mT76oxF",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -19449,8 +18593,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RtAe97jAhdSDHpFyW",
-   "left": 800,
-   "right": 801,
+   "left": 766,
+   "right": 767,
    "libraryNodeId": "aJaoyFzpFiCmARFyQ",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "RtAe97jAhdSDHpFyW",
@@ -19496,8 +18640,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 803,
-   "right": 806,
+   "left": 769,
+   "right": 772,
    "libraryNodeId": "6QisxuK45uAfu6hab",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -19677,8 +18821,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zpkS6cmoCaC7stBiZ",
-   "left": 804,
-   "right": 805,
+   "left": 770,
+   "right": 771,
    "libraryNodeId": "tf64ojgAvFp5s8ZLB",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "zpkS6cmoCaC7stBiZ",
@@ -19724,8 +18868,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 807,
-   "right": 810,
+   "left": 773,
+   "right": 776,
    "libraryNodeId": "HS3QsiQQgh2TLxtt6",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -19905,8 +19049,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "b2Ti9Lezq5EdYbDz3",
-   "left": 808,
-   "right": 809,
+   "left": 774,
+   "right": 775,
    "libraryNodeId": "iQLyWFs9b9oFcj8Z6",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "b2Ti9Lezq5EdYbDz3",
@@ -19952,8 +19096,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KQiAxfWXGv4XDMx8Z",
-   "left": 811,
-   "right": 814,
+   "left": 777,
+   "right": 780,
    "libraryNodeId": "EmdiXpxhbEhaYJXZu",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -20133,8 +19277,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bmP76HDXMH5Hr4xhp",
-   "left": 812,
-   "right": 813,
+   "left": 778,
+   "right": 779,
    "libraryNodeId": "hYvMHLQwXs9qtwqdq",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "bmP76HDXMH5Hr4xhp",
@@ -20156,8 +19300,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ytpNPXSCi6bodgink",
-   "left": 816,
-   "right": 817,
+   "left": 782,
+   "right": 783,
    "libraryNodeId": "q79PzyiiZajYYHNy9",
    "_id": "fnRcf2sdQBLiB5Hoq"
   },
@@ -20174,8 +19318,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "abTPWYzru5wSmrk6u",
-   "left": 820,
-   "right": 821,
+   "left": 786,
+   "right": 787,
    "libraryNodeId": "Z2fAJGopbeZhvdxnZ",
    "_id": "5d9zWx8nTNjKHBu7r"
   },
@@ -20255,8 +19399,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "abTPWYzru5wSmrk6u",
-   "left": 822,
-   "right": 829,
+   "left": 788,
+   "right": 795,
    "libraryNodeId": "wWWG3pbTYE5P3TKei",
    "definitions": [
     {
@@ -20352,8 +19496,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SH5HKWYvnSoicgBYt",
-   "left": 823,
-   "right": 824,
+   "left": 789,
+   "right": 790,
    "libraryNodeId": "kdyz8v95b2GNZHYs9",
    "definitions": [
     {
@@ -20438,8 +19582,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SH5HKWYvnSoicgBYt",
-   "left": 825,
-   "right": 826,
+   "left": 791,
+   "right": 792,
    "libraryNodeId": "3rDbCE3SiEM7dJbLh",
    "definitions": [
     {
@@ -20481,8 +19625,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "SH5HKWYvnSoicgBYt",
-   "left": 827,
-   "right": 828,
+   "left": 793,
+   "right": 794,
    "libraryNodeId": "24m38YNYcxFxTMBz6",
    "definitions": [
     {
@@ -20524,8 +19668,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "x9SMksrJNbzLSBmsN",
-   "left": 832,
-   "right": 835,
+   "left": 798,
+   "right": 801,
    "libraryNodeId": "bvj4JEdnmo94sx6oh",
    "advantage": 0,
    "definitions": [
@@ -20573,8 +19717,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "9hvnyEgBczh8e69iJ",
-   "left": 833,
-   "right": 834,
+   "left": 799,
+   "right": 800,
    "libraryNodeId": "2sXKEzZ6GpSYYccwG",
    "_id": "AGSj2FBwqEXmRT6Zt"
   },
@@ -20612,8 +19756,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "x9SMksrJNbzLSBmsN",
-   "left": 836,
-   "right": 837,
+   "left": 802,
+   "right": 803,
    "libraryNodeId": "HL8GYFYquCd3bJkDd",
    "_id": "nJpJZpbPcbdhSYAff"
   },
@@ -20662,8 +19806,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 839,
-   "right": 840,
+   "left": 805,
+   "right": 806,
    "libraryNodeId": "zx9DF4nMRfqb2KgeR",
    "definitions": [
     {
@@ -20749,8 +19893,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 841,
-   "right": 844,
+   "left": 807,
+   "right": 810,
    "libraryNodeId": "AWT4mc3vFwd9EqZmi",
    "_id": "63vSL3LwTqmajtkvr"
   },
@@ -20828,8 +19972,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "63vSL3LwTqmajtkvr",
-   "left": 842,
-   "right": 843,
+   "left": 808,
+   "right": 809,
    "libraryNodeId": "gAuHNye87aX65gwpK",
    "_id": "pD5cGyj3PEL7nX5cz"
   },
@@ -20973,8 +20117,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kyqNrLATEqDTW59gM",
-   "left": 845,
-   "right": 846,
+   "left": 811,
+   "right": 812,
    "libraryNodeId": "nkJicxGdFpL3AuGnn",
    "definitions": [
     {
@@ -21006,8 +20150,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
-   "left": 848,
-   "right": 863,
+   "left": 814,
+   "right": 829,
    "libraryNodeId": "AL2pSnPC4PrKF9dKF",
    "_id": "RxQqnkgzmFao8otrj"
   },
@@ -21034,8 +20178,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RxQqnkgzmFao8otrj",
-   "left": 849,
-   "right": 852,
+   "left": 815,
+   "right": 818,
    "libraryNodeId": "oEu7XJj84SG3tQTHX",
    "_id": "NTCZ3hY2LmXCnFerE"
   },
@@ -21056,8 +20200,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NTCZ3hY2LmXCnFerE",
-   "left": 850,
-   "right": 851,
+   "left": 816,
+   "right": 817,
    "libraryNodeId": "Kf4hW9vCfm2fKdsi8",
    "_id": "gEN5sX9ThEKGtPh2y"
   },
@@ -21207,8 +20351,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RxQqnkgzmFao8otrj",
-   "left": 853,
-   "right": 862,
+   "left": 819,
+   "right": 828,
    "libraryNodeId": "RZiakjQEqh8CWN6Fp",
    "spaceLeft": 0,
    "totalFilled": 2,
@@ -21237,8 +20381,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hFTt9wLRLwhJwogtj",
-   "left": 854,
-   "right": 857,
+   "left": 820,
+   "right": 823,
    "libraryNodeId": "37am4GDy6ak7i2sMh",
    "_id": "bSij7LQ9vppLdJn7G"
   },
@@ -21256,8 +20400,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "bSij7LQ9vppLdJn7G",
-   "left": 855,
-   "right": 856,
+   "left": 821,
+   "right": 822,
    "libraryNodeId": "ewSNP6ZtgXQRfpnuY",
    "_id": "mN6GE74fjngcKwnAv"
   },
@@ -21284,8 +20428,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hFTt9wLRLwhJwogtj",
-   "left": 858,
-   "right": 861,
+   "left": 824,
+   "right": 827,
    "libraryNodeId": "P8sfpKqeLDFeYweB4",
    "_id": "CCTXTrBoKoe2McJjr"
   },
@@ -21303,8 +20447,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "CCTXTrBoKoe2McJjr",
-   "left": 859,
-   "right": 860,
+   "left": 825,
+   "right": 826,
    "libraryNodeId": "m4yA7ueBXCAFqPqcH",
    "_id": "qj9KsQwXYNZ7xKoWv"
   },
@@ -21329,8 +20473,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
-   "left": 864,
-   "right": 989,
+   "left": 830,
+   "right": 955,
    "libraryNodeId": "YK6Jk4by5DPwQk6xB",
    "_id": "L5AQdJY9sFAPPW4ee"
   },
@@ -21377,8 +20521,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "L5AQdJY9sFAPPW4ee",
-   "left": 865,
-   "right": 988,
+   "left": 831,
+   "right": 954,
    "libraryNodeId": "pQBfHtxCMNwnYZNDw",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -21420,8 +20564,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "45Sfb9XRFwakovEbs",
-   "left": 866,
-   "right": 987,
+   "left": 832,
+   "right": 953,
    "libraryNodeId": "MuJkxtvJtbBJuNe6L",
    "_id": "Ds3Le89gQ7XD6GvvK"
   },
@@ -21481,8 +20625,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ds3Le89gQ7XD6GvvK",
-   "left": 867,
-   "right": 924,
+   "left": 833,
+   "right": 890,
    "libraryNodeId": "haXhePuTszJyiinE3",
    "_id": "Spo4avcxPWRqr8ea3"
   },
@@ -21566,8 +20710,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Spo4avcxPWRqr8ea3",
-   "left": 868,
-   "right": 909,
+   "left": 834,
+   "right": 875,
    "libraryNodeId": "aNnBNFT7pfRC8WriD",
    "abilityMod": 5,
    "_id": "4jkRzncMCX7ip8fcb"
@@ -21683,8 +20827,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4jkRzncMCX7ip8fcb",
-   "left": 869,
-   "right": 878,
+   "left": 835,
+   "right": 844,
    "libraryNodeId": "abADqxHqSQ9qpSvce",
    "_id": "4ZmBFnxXZBpfXKk3M"
   },
@@ -21721,8 +20865,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4ZmBFnxXZBpfXKk3M",
-   "left": 870,
-   "right": 877,
+   "left": 836,
+   "right": 843,
    "libraryNodeId": "n3CxoggWEa3EKERsM",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21738,8 +20882,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PMSJDYbfoBn2KjDxz",
-   "left": 871,
-   "right": 876,
+   "left": 837,
+   "right": 842,
    "libraryNodeId": "ipP8djetsWbXZ9WaL",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21775,8 +20919,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "PZMxHjgi7uyXKL4zs",
-   "left": 872,
-   "right": 875,
+   "left": 838,
+   "right": 841,
    "libraryNodeId": "nMeZEsq28ye85E4mR",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21794,8 +20938,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "y6c5STXRfbofQCNPA",
-   "left": 873,
-   "right": 874,
+   "left": 839,
+   "right": 840,
    "libraryNodeId": "MwbTMcch4pchbj7p7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21855,8 +20999,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4jkRzncMCX7ip8fcb",
-   "left": 879,
-   "right": 908,
+   "left": 845,
+   "right": 874,
    "libraryNodeId": "4FDrphYs6MfWL2Ac4",
    "_id": "vB4ukLCYoB3vjNMiH"
   },
@@ -21880,8 +21024,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "vB4ukLCYoB3vjNMiH",
-   "left": 880,
-   "right": 907,
+   "left": 846,
+   "right": 873,
    "libraryNodeId": "iuBjgYMngzxaiHsNF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21918,8 +21062,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DYHp4jBYwkE85oiDN",
-   "left": 881,
-   "right": 882,
+   "left": 847,
+   "right": 848,
    "libraryNodeId": "N5aGR83mcS3wyGH9t",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21954,8 +21098,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "DYHp4jBYwkE85oiDN",
-   "left": 883,
-   "right": 906,
+   "left": 849,
+   "right": 872,
    "libraryNodeId": "hxgqj3JBt2MrG6myZ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -21969,8 +21113,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2MoFuJ5tm8RFp5N2L",
-   "left": 884,
-   "right": 905,
+   "left": 850,
+   "right": 871,
    "libraryNodeId": "EZMqnNK4DSQHGrFpk",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22022,8 +21166,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "FtuNZpWdPXYBBn2Sp",
-   "left": 885,
-   "right": 886,
+   "left": 851,
+   "right": 852,
    "libraryNodeId": "7vPsKNxTpqjbrB5FJ",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22065,8 +21209,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "FtuNZpWdPXYBBn2Sp",
-   "left": 887,
-   "right": 890,
+   "left": 853,
+   "right": 856,
    "libraryNodeId": "dsCM3K7pcJ6696Dxv",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22118,8 +21262,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "G3ztC7bKenZLrWst3",
-   "left": 888,
-   "right": 889,
+   "left": 854,
+   "right": 855,
    "libraryNodeId": "Jvmh7esm9rs33TSxc",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22161,8 +21305,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "FtuNZpWdPXYBBn2Sp",
-   "left": 891,
-   "right": 894,
+   "left": 857,
+   "right": 860,
    "libraryNodeId": "PFNaGbo7Cu3nzRhqD",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22214,8 +21358,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "EEjtvy9PrSAuDHqLh",
-   "left": 892,
-   "right": 893,
+   "left": 858,
+   "right": 859,
    "libraryNodeId": "NNGfq52MiyCn2aj6c",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22301,8 +21445,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "FtuNZpWdPXYBBn2Sp",
-   "left": 895,
-   "right": 904,
+   "left": 861,
+   "right": 870,
    "libraryNodeId": "Qxh7szyWPw336zeHn",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22317,8 +21461,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KZEqNMWhRPrPKFq6Q",
-   "left": 896,
-   "right": 897,
+   "left": 862,
+   "right": 863,
    "libraryNodeId": "xi6tr4aZ3T6Pou9ua",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22355,8 +21499,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KZEqNMWhRPrPKFq6Q",
-   "left": 898,
-   "right": 899,
+   "left": 864,
+   "right": 865,
    "libraryNodeId": "tk4skNypnDH67yFby",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22399,8 +21543,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KZEqNMWhRPrPKFq6Q",
-   "left": 900,
-   "right": 903,
+   "left": 866,
+   "right": 869,
    "libraryNodeId": "Pi72hYmm3LTA9Ayen",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22418,8 +21562,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "EWDNr3pdg3qWp94Zh",
-   "left": 901,
-   "right": 902,
+   "left": 867,
+   "right": 868,
    "libraryNodeId": "qarTSL7AfmnA2LZx8",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22516,8 +21660,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Spo4avcxPWRqr8ea3",
-   "left": 910,
-   "right": 915,
+   "left": 876,
+   "right": 881,
    "libraryNodeId": "o7Stqka9kzeippyXW",
    "_id": "P8wpJPjxogLm3TP8w"
   },
@@ -22570,8 +21714,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "P8wpJPjxogLm3TP8w",
-   "left": 911,
-   "right": 914,
+   "left": 877,
+   "right": 880,
    "libraryNodeId": "i3vHnxjwhJTqBPHXF",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22586,8 +21730,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Tv4XBQaCb2ZN24mm9",
-   "left": 912,
-   "right": 913,
+   "left": 878,
+   "right": 879,
    "libraryNodeId": "nMLuqaAJLf99rN6c7",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -22629,8 +21773,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Spo4avcxPWRqr8ea3",
-   "left": 916,
-   "right": 921,
+   "left": 882,
+   "right": 887,
    "libraryNodeId": "87LFnffxZtbcejaMw",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -22688,8 +21832,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "vC7kgkZ2FwrZxX9R2",
-   "left": 917,
-   "right": 920,
+   "left": 883,
+   "right": 886,
    "libraryNodeId": "ijjYX4YaNM3fKWCAq",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "vC7kgkZ2FwrZxX9R2",
@@ -22730,8 +21874,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6meJQExpvHYffYyNj",
-   "left": 918,
-   "right": 919,
+   "left": 884,
+   "right": 885,
    "libraryNodeId": "cwDfvAHWtDBY4koim",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -22770,8 +21914,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Spo4avcxPWRqr8ea3",
-   "left": 922,
-   "right": 923,
+   "left": 888,
+   "right": 889,
    "libraryNodeId": "J22jWeZ3LBjwxDLst",
    "definitions": [
     {
@@ -22856,8 +22000,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ds3Le89gQ7XD6GvvK",
-   "left": 925,
-   "right": 934,
+   "left": 891,
+   "right": 900,
    "libraryNodeId": "h9pwvyfrh8zLKJs3t",
    "_id": "gr8kdBfAJPqQ9YhfL"
   },
@@ -22965,8 +22109,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gr8kdBfAJPqQ9YhfL",
-   "left": 926,
-   "right": 933,
+   "left": 892,
+   "right": 899,
    "libraryNodeId": "7zmQfavdPadQMYD4y",
    "_id": "Bvh52mQgM6KJsLmRo"
   },
@@ -23035,8 +22179,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Bvh52mQgM6KJsLmRo",
-   "left": 927,
-   "right": 928,
+   "left": 893,
+   "right": 894,
    "libraryNodeId": "ShD9ERKJzGTr2yZby",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -23080,8 +22224,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Bvh52mQgM6KJsLmRo",
-   "left": 929,
-   "right": 932,
+   "left": 895,
+   "right": 898,
    "libraryNodeId": "Hc5SjdChuG9LMD4A4",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -23120,8 +22264,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "qtDXK55PZTWXoX8aY",
-   "left": 930,
-   "right": 931,
+   "left": 896,
+   "right": 897,
    "libraryNodeId": "X4hYGQSGytunQZ4ra",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -23167,8 +22311,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ds3Le89gQ7XD6GvvK",
-   "left": 935,
-   "right": 970,
+   "left": 901,
+   "right": 936,
    "libraryNodeId": "REW293CENtjQfgYa2",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -23191,8 +22335,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWwJ92HrQTQmB5FTo",
-   "left": 936,
-   "right": 967,
+   "left": 902,
+   "right": 933,
    "libraryNodeId": "pEEYStDZDuD2w46R7",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
@@ -23279,8 +22423,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "hL6Afr8Loo3NhKJpC",
-   "left": 937,
-   "right": 966,
+   "left": 903,
+   "right": 932,
    "libraryNodeId": "c9GJio76ihY7pkfGo",
    "abilityMod": 5,
    "deactivatedByToggle": true,
@@ -23405,8 +22549,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "AboaXWgvinjAvjCy6",
-   "left": 938,
-   "right": 955,
+   "left": 904,
+   "right": 921,
    "libraryNodeId": "32tLtxfWjMFB8opwM",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
@@ -23426,8 +22570,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kq2cLpA3CPqumeQTE",
-   "left": 939,
-   "right": 950,
+   "left": 905,
+   "right": 916,
    "libraryNodeId": "pqTdxLuyu49ZqcDuP",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23448,8 +22592,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "c3yeCCeNC5BenLa9u",
-   "left": 940,
-   "right": 949,
+   "left": 906,
+   "right": 915,
    "libraryNodeId": "HeaJxGgJBHfB5tfzA",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23537,8 +22681,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "TEvCL9ZpBDL6XA6Gf",
-   "left": 941,
-   "right": 948,
+   "left": 907,
+   "right": 914,
    "libraryNodeId": "CsLQ4qhwnMCmDhcqz",
    "abilityMod": 5,
    "deactivatedByAncestor": true,
@@ -23640,8 +22784,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "udMCtLquupWfAwnzw",
-   "left": 942,
-   "right": 947,
+   "left": 908,
+   "right": 913,
    "libraryNodeId": "AgYJ3Qw7xvtXo4zFy",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23682,8 +22826,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "F7PxwLTqHYt4H86Fh",
-   "left": 943,
-   "right": 946,
+   "left": 909,
+   "right": 912,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23701,8 +22845,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Btc5iWzb6ZmjRPdhP",
-   "left": 944,
-   "right": 945,
+   "left": 910,
+   "right": 911,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23743,8 +22887,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kq2cLpA3CPqumeQTE",
-   "left": 951,
-   "right": 954,
+   "left": 917,
+   "right": 920,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23762,8 +22906,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "2QDrCpMz8SBYnbimj",
-   "left": 952,
-   "right": 953,
+   "left": 918,
+   "right": 919,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23802,8 +22946,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "AboaXWgvinjAvjCy6",
-   "left": 956,
-   "right": 959,
+   "left": 922,
+   "right": 925,
    "libraryNodeId": "SiXSccaBZxEbSbxWH",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
@@ -23844,8 +22988,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "6z4JN9BQ5dZcPsHMT",
-   "left": 957,
-   "right": 958,
+   "left": 923,
+   "right": 924,
    "libraryNodeId": "RpBPH7NoC2sE9ECSz",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -23965,8 +23109,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "AboaXWgvinjAvjCy6",
-   "left": 960,
-   "right": 965,
+   "left": 926,
+   "right": 931,
    "libraryNodeId": "buaEZcLh5QkbdAmsp",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
@@ -24006,8 +23150,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xFNp2PZsj8eBmBZRe",
-   "left": 961,
-   "right": 964,
+   "left": 927,
+   "right": 930,
    "libraryNodeId": "5WBaG4Qqd7Ed4kfFx",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24025,8 +23169,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "RwuJtPxEmDM7kqiNz",
-   "left": 962,
-   "right": 963,
+   "left": 928,
+   "right": 929,
    "libraryNodeId": "7iZibpkgq5Z7xuDwX",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24065,8 +23209,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "tWwJ92HrQTQmB5FTo",
-   "left": 968,
-   "right": 969,
+   "left": 934,
+   "right": 935,
    "libraryNodeId": "G69mT9HitCNq9WemM",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "tWwJ92HrQTQmB5FTo",
@@ -24115,8 +23259,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ds3Le89gQ7XD6GvvK",
-   "left": 971,
-   "right": 984,
+   "left": 937,
+   "right": 950,
    "libraryNodeId": "R8K48Ci6HeMsmjGs5",
    "deactivatedBySelf": true,
    "inactive": true,
@@ -24178,8 +23322,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "kdkGoLJyq4WtYxYLs",
-   "left": 972,
-   "right": 983,
+   "left": 938,
+   "right": 949,
    "libraryNodeId": "94Rvoh4cSycRxGNGn",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
@@ -24272,8 +23416,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "KhrMpKAxK6opG8GQK",
-   "left": 973,
-   "right": 982,
+   "left": 939,
+   "right": 948,
    "libraryNodeId": "hJwWAhCgcgunamXb4",
    "deactivatedByToggle": true,
    "deactivatingToggleId": "kdkGoLJyq4WtYxYLs",
@@ -24338,8 +23482,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "c45Q6KnmNdgaiYgJT",
-   "left": 974,
-   "right": 981,
+   "left": 940,
+   "right": 947,
    "libraryNodeId": "7tLjLWAAnfuyEqwGQ",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24413,8 +23557,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "4Z6TtKPesQA4maMyj",
-   "left": 975,
-   "right": 980,
+   "left": 941,
+   "right": 946,
    "libraryNodeId": "K3yajj5nMsginZ33f",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24472,8 +23616,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "eidp72HDiQCQ8NxPD",
-   "left": 976,
-   "right": 979,
+   "left": 942,
+   "right": 945,
    "libraryNodeId": "hnb9BTCiMiajEQGNR",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24491,8 +23635,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "eFXKaPYLD2XJKmq5B",
-   "left": 977,
-   "right": 978,
+   "left": 943,
+   "right": 944,
    "libraryNodeId": "hd2p2jYQzHdKN64xv",
    "deactivatedByAncestor": true,
    "deactivatedByToggle": true,
@@ -24512,8 +23656,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Ds3Le89gQ7XD6GvvK",
-   "left": 985,
-   "right": 986,
+   "left": 951,
+   "right": 952,
    "libraryNodeId": "8tz4PxozTiX2nxARh",
    "_id": "23DniY8AaqSJYw5Jn"
   },
@@ -24538,8 +23682,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
-   "left": 990,
-   "right": 1001,
+   "left": 956,
+   "right": 967,
    "libraryNodeId": "Sk33cBtaMXTwzSBrW",
    "_id": "Kju2uAiZKh5T35s3r"
   },
@@ -24579,8 +23723,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "Kju2uAiZKh5T35s3r",
-   "left": 991,
-   "right": 1000,
+   "left": 957,
+   "right": 966,
    "libraryNodeId": "Qv5WEfS4BjjKwr5qv",
    "spaceLeft": 0,
    "totalFilled": 1,
@@ -24615,8 +23759,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "zfnn9vZosKsifTCDG",
-   "left": 992,
-   "right": 999,
+   "left": 958,
+   "right": 965,
    "libraryNodeId": "PNf6wPvAxGqh5Kbrr",
    "_id": "pqpuFcq3CmtwwHfa4"
   },
@@ -24657,8 +23801,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "pqpuFcq3CmtwwHfa4",
-   "left": 993,
-   "right": 998,
+   "left": 959,
+   "right": 964,
    "libraryNodeId": "2FTwj7vpe28syMbFc",
    "spaceLeft": 0,
    "totalFilled": 2,
@@ -24691,8 +23835,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "93R4Xe8xZpKyhvSuB",
-   "left": 994,
-   "right": 997,
+   "left": 960,
+   "right": 963,
    "libraryNodeId": "btYXApzn4J5AFN6t9",
    "_id": "ku4vuyNQTiqw7a7qv"
   },
@@ -24729,8 +23873,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ku4vuyNQTiqw7a7qv",
-   "left": 995,
-   "right": 996,
+   "left": 961,
+   "right": 962,
    "libraryNodeId": "7RHjZcjEBb8JkdS9P",
    "_id": "jr39B6cdtsMhYTCsg"
   },
@@ -24755,8 +23899,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xrJFfgXPtQqcd2Tzr",
-   "left": 1002,
-   "right": 1009,
+   "left": 968,
+   "right": 975,
    "libraryNodeId": "vAZQTg82dsbdiXq2G",
    "_id": "xD3cqzvoyoKkEHo4e"
   },
@@ -24776,8 +23920,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "xD3cqzvoyoKkEHo4e",
-   "left": 1003,
-   "right": 1008,
+   "left": 969,
+   "right": 974,
    "libraryNodeId": "aHjw5nqtnnKNG8qLq",
    "_id": "ySz7Qr8mWmiuANFcj"
   },
@@ -24798,8 +23942,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "ySz7Qr8mWmiuANFcj",
-   "left": 1004,
-   "right": 1007,
+   "left": 970,
+   "right": 973,
    "libraryNodeId": "NYZgPdoy5YCPK7nLw",
    "_id": "GZmn3wmgTEbwhNf4t"
   },
@@ -24836,8 +23980,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "GZmn3wmgTEbwhNf4t",
-   "left": 1005,
-   "right": 1006,
+   "left": 971,
+   "right": 972,
    "libraryNodeId": "gGaDc8hqkd3KBEPSd",
    "deactivatedByAncestor": true,
    "inactive": true,
@@ -24918,8 +24062,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "g29pT5sAuzry9Qrpi",
-   "left": 1011,
-   "right": 1012,
+   "left": 977,
+   "right": 978,
    "libraryNodeId": "e5p8CnFShLYNjiYxH",
    "totalFilled": 0,
    "_id": "RdTvbc4woKbaXwF9z"
@@ -24937,8 +24081,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "g29pT5sAuzry9Qrpi",
-   "left": 1013,
-   "right": 1014,
+   "left": 979,
+   "right": 980,
    "libraryNodeId": "BdjYFBs4TQwJ3RaFt",
    "_id": "Ts4bkMP8dWf2ErGt5"
   },
@@ -25037,8 +24181,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1017,
-   "right": 1018,
+   "left": 983,
+   "right": 984,
    "libraryNodeId": "n5w6tEFTcbs4qXTez",
    "totalFilled": 0,
    "_id": "hPA3vWWEvLpCNbZ5K"
@@ -25132,8 +24276,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1019,
-   "right": 1020,
+   "left": 985,
+   "right": 986,
    "libraryNodeId": "Nd8SLeKqKZfArCMSG",
    "totalFilled": 0,
    "_id": "4Hw2RKqD6hKAZnBks"
@@ -25227,8 +24371,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1021,
-   "right": 1022,
+   "left": 987,
+   "right": 988,
    "libraryNodeId": "n99FmZZjmyJYfzoJz",
    "totalFilled": 0,
    "_id": "4sfae4ecrKMpPsLae"
@@ -25322,8 +24466,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1023,
-   "right": 1024,
+   "left": 989,
+   "right": 990,
    "libraryNodeId": "4xw5PxAZYajvhX5kd",
    "totalFilled": 0,
    "_id": "4JPubry32jPhJGRPv"
@@ -25402,8 +24546,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1025,
-   "right": 1030,
+   "left": 991,
+   "right": 996,
    "libraryNodeId": "HgyMun7txscZfGM8S",
    "totalFilled": 2,
    "_id": "gNBxXtfaX7ezRERs2"
@@ -25431,8 +24575,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gNBxXtfaX7ezRERs2",
-   "left": 1026,
-   "right": 1027,
+   "left": 992,
+   "right": 993,
    "libraryNodeId": "Ecv6np9u3vtWrYSoe",
    "_id": "kePAvLpyZn7RXuMJB"
   },
@@ -25459,8 +24603,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "gNBxXtfaX7ezRERs2",
-   "left": 1028,
-   "right": 1029,
+   "left": 994,
+   "right": 995,
    "libraryNodeId": "Ecv6np9u3vtWrYSoe",
    "_id": "wYw8v5K5Zs89TgzEG"
   },
@@ -25486,8 +24630,8 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1031,
-   "right": 1032,
+   "left": 997,
+   "right": 998,
    "libraryNodeId": "kA3HrWenb9nuwRWcC",
    "_id": "skfRxGcjFwjw7NJhS"
   },
@@ -25504,10 +24648,844 @@
     "id": "rKXQHswxHph7zbQ4J"
    },
    "parentId": "NJ767nQd5AvJ6eebC",
-   "left": 1033,
-   "right": 1034,
+   "left": 999,
+   "right": 1000,
    "libraryNodeId": "Cj4uMiGGnPypJPgu2",
    "_id": "f5CBtWRX8bRc6difW"
+  },
+  {
+   "color": "#757575",
+   "description": {
+    "text": "1d4 piercing\n- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+    "value": "1d4 piercing\n- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+    "hash": 4422498798296390,
+    "inlineCalculations": []
+   },
+   "equipped": true,
+   "fillSlots": false,
+   "icon": {
+    "name": "broad-dagger",
+    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
+   },
+   "libraryTags": [
+    "simple weapon",
+    "melee weapon",
+    "mundane",
+    "dagger",
+    "LoV"
+   ],
+   "name": "Dagger",
+   "plural": "Daggers",
+   "quantity": 2,
+   "searchable": false,
+   "showIncrement": true,
+   "slotFillerCondition": "showPHB2024",
+   "slotFillerConditionNote": "Requires Player's Handbook (2024) Source",
+   "tags": [
+    "simple weapon",
+    "melee weapon",
+    "mundane",
+    "dagger",
+    "LoV",
+    "weapon"
+   ],
+   "type": "item",
+   "value": 2,
+   "weight": 1,
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "left": 1003,
+   "right": 1036,
+   "libraryNodeId": "KvTXiYfLaESPszpNp",
+   "_id": "gW28W4aStWBKsw5t4"
+  },
+  {
+   "attributeType": "utility",
+   "baseValue": {
+    "calculation": "0",
+    "_key": "baseValue",
+    "type": "_calculation",
+    "hash": 3136312542826423,
+    "parseNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "parseError": null,
+    "errors": [],
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "value": 0
+   },
+   "name": "Weapons Equipped",
+   "tags": [],
+   "type": "attribute",
+   "variableName": "weaponsEquipped",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "gW28W4aStWBKsw5t4",
+   "left": 1004,
+   "right": 1007,
+   "libraryNodeId": "zhGWfx8tMKyMxGNNf",
+   "total": 2,
+   "value": 2,
+   "advantage": 0,
+   "definitions": [
+    {
+     "_id": "9TQ79AqMFruaZ6mpH"
+    }
+   ],
+   "effectIds": [
+    "tC2QNg2wgHYAR8WzS"
+   ],
+   "_id": "9TQ79AqMFruaZ6mpH"
+  },
+  {
+   "amount": {
+    "calculation": "#item.quantity",
+    "_key": "amount",
+    "type": "_calculation",
+    "hash": 6704438636654495,
+    "parseNode": {
+     "parseType": "accessor",
+     "name": "#item",
+     "path": [
+      "quantity"
+     ]
+    },
+    "parseError": null,
+    "errors": [],
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 2
+    },
+    "value": 2
+   },
+   "name": "Weapon Equipped",
+   "operation": "add",
+   "stats": [
+    "weaponsEquipped"
+   ],
+   "tags": [],
+   "type": "effect",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "9TQ79AqMFruaZ6mpH",
+   "left": 1005,
+   "right": 1006,
+   "libraryNodeId": "e3wjcaq3eiorxTZ8c",
+   "_id": "tC2QNg2wgHYAR8WzS"
+  },
+  {
+   "groupStats": true,
+   "hideStatsGroup": true,
+   "location": "start",
+   "tab": "actions",
+   "tags": [],
+   "type": "folder",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "gW28W4aStWBKsw5t4",
+   "left": 1008,
+   "right": 1035,
+   "libraryNodeId": "dvN2K6mooEEEpLenM",
+   "_id": "5gJKrWXboHbscX86Z"
+  },
+  {
+   "description": {
+    "text": "- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+    "value": "- **Finesse.** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n- **Light.** When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n- **Thrown (20/60 ft.).** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.\n- **Mastery: Nick.** When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+    "hash": 4780868246907752,
+    "inlineCalculations": []
+   },
+   "name": "Dagger",
+   "summary": {
+    "text": "Finesse, Light, Thrown (20/60 ft.)\nMastery: Nick",
+    "value": "Finesse, Light, Thrown (20/60 ft.)\nMastery: Nick",
+    "hash": 4444419372449137,
+    "inlineCalculations": []
+   },
+   "tags": [],
+   "type": "feature",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "5gJKrWXboHbscX86Z",
+   "left": 1009,
+   "right": 1010,
+   "libraryNodeId": "eLi5TDSsh53o4sCcM",
+   "_id": "Byro7Lbvg6y3ZW8Kx"
+  },
+  {
+   "actionType": "attack",
+   "attackRoll": {
+    "calculation": "0",
+    "_key": "attackRoll",
+    "type": "_calculation",
+    "hash": 3136312542826423,
+    "parseNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 4
+    },
+    "unaffected": 0,
+    "proficiencyBonus": 3,
+    "value": 4,
+    "errors": [],
+    "effectIds": [
+     "3SaoYAWaX23FCvzmL"
+    ],
+    "proficiencyIds": [
+     "ZMQJuTGQSSXifJXtw"
+    ],
+    "proficiency": 1
+   },
+   "fillSlots": false,
+   "icon": {
+    "name": "broad-dagger",
+    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
+   },
+   "libraryTags": [],
+   "name": "Dagger",
+   "resources": {
+    "itemsConsumed": [],
+    "attributesConsumed": []
+   },
+   "searchable": false,
+   "tags": [
+    "attack",
+    "meleeAttack",
+    "finesseAttack",
+    "oneHandedAttack",
+    "weaponAttack",
+    "daggerWeapon",
+    "simpleWeapon"
+   ],
+   "target": "singleTarget",
+   "type": "action",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "5gJKrWXboHbscX86Z",
+   "left": 1011,
+   "right": 1016,
+   "libraryNodeId": "rrF6w5BgPWXQbZchB",
+   "_id": "9rAxuBYowWNrJ66ZP"
+  },
+  {
+   "branchType": "hit",
+   "tags": [],
+   "type": "branch",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "9rAxuBYowWNrJ66ZP",
+   "left": 1012,
+   "right": 1015,
+   "libraryNodeId": "BNZBdRgwJwKikQYqt",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "WKDbWjr7Y9CNXq6qt"
+  },
+  {
+   "amount": {
+    "calculation": "1d4",
+    "_key": "amount",
+    "type": "_calculation",
+    "hash": 5702001471546365,
+    "parseNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "operator",
+     "left": {
+      "parseType": "roll",
+      "left": {
+       "parseType": "constant",
+       "valueType": "number",
+       "value": 1
+      },
+      "right": {
+       "parseType": "constant",
+       "valueType": "number",
+       "value": 4
+      }
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "operator": "+"
+    },
+    "unaffected": "d4",
+    "value": "d4 + 1",
+    "errors": [],
+    "effectIds": [
+     "n6mXetQavah3MMpc8"
+    ]
+   },
+   "damageType": "piercing",
+   "fillSlots": false,
+   "libraryTags": [],
+   "searchable": false,
+   "tags": [
+    "damage",
+    "finesseDamage",
+    "oneHandedDamage",
+    "meleeDamage",
+    "weaponDamage",
+    "D4DamageRoll"
+   ],
+   "target": "target",
+   "type": "damage",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "WKDbWjr7Y9CNXq6qt",
+   "left": 1013,
+   "right": 1014,
+   "libraryNodeId": "y7RM6Q4E7J9BrKkMB",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "4waRRTh5W8oXdBbgj"
+  },
+  {
+   "actionType": "attack",
+   "attackRoll": {
+    "calculation": "0",
+    "_key": "attackRoll",
+    "type": "_calculation",
+    "hash": 3136312542826423,
+    "parseNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 4
+    },
+    "unaffected": 0,
+    "proficiencyBonus": 3,
+    "value": 4,
+    "errors": [],
+    "effectIds": [
+     "3SaoYAWaX23FCvzmL"
+    ],
+    "proficiencyIds": [
+     "ZMQJuTGQSSXifJXtw"
+    ],
+    "proficiency": 1
+   },
+   "fillSlots": false,
+   "icon": {
+    "name": "broad-dagger",
+    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
+   },
+   "libraryTags": [],
+   "name": "Dagger (Throwing)",
+   "resources": {
+    "itemsConsumed": [
+     {
+      "_id": "gTpGAKakSm9W7xEhe",
+      "tag": "dagger",
+      "quantity": {
+       "calculation": "1",
+       "_key": "resources.itemsConsumed[0].quantity",
+       "type": "_calculation",
+       "hash": 1485272252048968,
+       "parseNode": {
+        "parseType": "constant",
+        "valueType": "number",
+        "value": 1
+       },
+       "parseError": null,
+       "errors": [],
+       "valueNode": {
+        "parseType": "constant",
+        "valueType": "number",
+        "value": 1
+       },
+       "value": 1
+      }
+     }
+    ],
+    "attributesConsumed": []
+   },
+   "searchable": false,
+   "summary": {
+    "text": "Range (20/60 ft.)",
+    "value": "Range (20/60 ft.)",
+    "hash": 4361636177354786,
+    "inlineCalculations": []
+   },
+   "tags": [
+    "attack",
+    "finesseAttack",
+    "oneHandedAttack",
+    "weaponAttack",
+    "daggerWeapon",
+    "simpleWeapon",
+    "thrownAttack"
+   ],
+   "target": "singleTarget",
+   "type": "action",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "5gJKrWXboHbscX86Z",
+   "left": 1017,
+   "right": 1022,
+   "libraryNodeId": "SmGBrvWdSA4rkkkFD",
+   "insufficientResources": true,
+   "_id": "Po3dPbHguuKLZRA5g"
+  },
+  {
+   "branchType": "hit",
+   "tags": [],
+   "type": "branch",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "Po3dPbHguuKLZRA5g",
+   "left": 1018,
+   "right": 1021,
+   "libraryNodeId": "WvCFidYsqZbvCyRi5",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "hm9cSBneTGigFXYCc"
+  },
+  {
+   "amount": {
+    "calculation": "1d4",
+    "_key": "amount",
+    "type": "_calculation",
+    "hash": 5702001471546365,
+    "parseNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "operator",
+     "left": {
+      "parseType": "roll",
+      "left": {
+       "parseType": "constant",
+       "valueType": "number",
+       "value": 1
+      },
+      "right": {
+       "parseType": "constant",
+       "valueType": "number",
+       "value": 4
+      }
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "operator": "+"
+    },
+    "unaffected": "d4",
+    "value": "d4 + 1",
+    "errors": [],
+    "effectIds": [
+     "n6mXetQavah3MMpc8"
+    ]
+   },
+   "damageType": "piercing",
+   "fillSlots": false,
+   "libraryTags": [],
+   "searchable": false,
+   "tags": [
+    "thrownDamage",
+    "damage",
+    "finesseDamage",
+    "oneHandedDamage",
+    "weaponDamage",
+    "D4DamageRoll"
+   ],
+   "target": "target",
+   "type": "damage",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "hm9cSBneTGigFXYCc",
+   "left": 1019,
+   "right": 1020,
+   "libraryNodeId": "exPEiuTfBtWurDyte",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "wQYK4GvjfbMg323Bs"
+  },
+  {
+   "actionType": "bonus",
+   "attackRoll": {
+    "calculation": "0",
+    "_key": "attackRoll",
+    "type": "_calculation",
+    "hash": 3136312542826423,
+    "parseNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 4
+    },
+    "unaffected": 0,
+    "proficiencyBonus": 3,
+    "value": 4,
+    "errors": [],
+    "effectIds": [
+     "3SaoYAWaX23FCvzmL"
+    ],
+    "proficiencyIds": [
+     "ZMQJuTGQSSXifJXtw"
+    ],
+    "proficiency": 1
+   },
+   "fillSlots": false,
+   "icon": {
+    "name": "broad-dagger",
+    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
+   },
+   "libraryTags": [],
+   "name": "Dagger (Two Weapon Fighting)",
+   "resources": {
+    "itemsConsumed": [],
+    "attributesConsumed": []
+   },
+   "searchable": false,
+   "tags": [
+    "attack",
+    "meleeAttack",
+    "finesseAttack",
+    "weaponAttack",
+    "daggerWeapon",
+    "simpleWeapon",
+    "lightWeapon",
+    "offHandAttack",
+    "oneHandedAttack"
+   ],
+   "target": "singleTarget",
+   "type": "action",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "5gJKrWXboHbscX86Z",
+   "left": 1023,
+   "right": 1028,
+   "libraryNodeId": "36YpdkDz48eLR2qtd",
+   "_id": "uiopKxuoCsdysPRpv"
+  },
+  {
+   "branchType": "hit",
+   "tags": [],
+   "type": "branch",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "uiopKxuoCsdysPRpv",
+   "left": 1024,
+   "right": 1027,
+   "libraryNodeId": "P5MiFTuAzb6vbsjHn",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "XweqFFrEFsK4uKvpB"
+  },
+  {
+   "amount": {
+    "calculation": "1d4",
+    "_key": "amount",
+    "type": "_calculation",
+    "hash": 5702001471546365,
+    "parseNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "parseError": null,
+    "errors": [],
+    "valueNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "value": "d4"
+   },
+   "damageType": "piercing",
+   "fillSlots": false,
+   "libraryTags": [],
+   "searchable": false,
+   "tags": [
+    "meleeDamage",
+    "damage",
+    "offHandDamage",
+    "finesseDamage",
+    "oneHandedDamage",
+    "weaponDamage",
+    "D4DamageRoll"
+   ],
+   "target": "target",
+   "type": "damage",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "XweqFFrEFsK4uKvpB",
+   "left": 1025,
+   "right": 1026,
+   "libraryNodeId": "3KRX4wxqpXoduydJu",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "vdaCkZFaM39Y3BL2D"
+  },
+  {
+   "actionType": "bonus",
+   "attackRoll": {
+    "calculation": "0",
+    "_key": "attackRoll",
+    "type": "_calculation",
+    "hash": 3136312542826423,
+    "parseNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 0
+    },
+    "parseError": null,
+    "valueNode": {
+     "parseType": "constant",
+     "valueType": "number",
+     "value": 4
+    },
+    "unaffected": 0,
+    "proficiencyBonus": 3,
+    "value": 4,
+    "errors": [],
+    "effectIds": [
+     "3SaoYAWaX23FCvzmL"
+    ],
+    "proficiencyIds": [
+     "ZMQJuTGQSSXifJXtw"
+    ],
+    "proficiency": 1
+   },
+   "fillSlots": false,
+   "icon": {
+    "name": "broad-dagger",
+    "shape": "M62.936 16.73L19.72 59.95c1.622 12.54 7.583 26.894 19.39 41.904l65.974-65.973C90.058 24.2 75.52 18.26 62.937 16.73zM96.1 71.295L74.895 92.5c6.34 11.07 15.39 23.783 26.533 36.965l25.197-36.94c-10.865-8.725-21.27-15.93-30.525-21.23zM258.627 88.26l19.406 19.408L112.15 273.55l-19.408-19.405 34.88 101.255 54.08-12.298-51.913-51.91 165.884-165.883 51.908 51.907 12.3-54.08L258.628 88.26zm-117.682 16.435L114.25 143.83c2.63 2.796 5.335 5.595 8.125 8.385 1.305 1.305 2.612 2.592 3.92 3.863l38.05-28.486c-2.757-2.94-5.6-5.883-8.532-8.817-4.95-4.95-9.925-9.645-14.868-14.08zm35.877 36.903l-36.564 27.37c9.672 8.487 19.167 15.894 28.04 22.005l26.266-26.266c-5.07-7.363-11.01-15.144-17.742-23.11zm101.34 27.652l-22.967 22.967c54.55 55.23 93.45 99.893 117.893 132.922 13.023 17.596 21.977 31.83 27.18 43.22 2.6 5.695 4.322 10.65 4.923 15.554.603 4.903-.024 10.743-4.266 15.025-4.243 4.28-10.11 4.957-15.014 4.373-4.905-.585-9.854-2.296-15.54-4.887-11.375-5.182-25.592-14.118-43.183-27.135-33.02-24.434-77.71-63.365-133.044-118.02l-21.457 21.457c78.36 65.017 223.158 187.35 324.5 219.406-36.243-99.91-155.985-246.05-219.024-324.883zm-36.183 36.184l-34.623 34.62c54.882 54.197 99.09 92.638 130.948 116.214 16.98 12.565 30.55 20.932 39.812 25.152 3.486 1.588 6.076 2.39 8.057 2.863-.476-2-1.294-4.627-2.906-8.158-4.244-9.292-12.63-22.88-25.202-39.87-23.586-31.868-61.997-76.044-116.087-130.82z"
+   },
+   "libraryTags": [],
+   "name": "Dagger (Throwing, Two Weapon Fighting)",
+   "resources": {
+    "itemsConsumed": [
+     {
+      "_id": "fLHvngcxgdXEZrqgQ",
+      "tag": "dagger",
+      "quantity": {
+       "calculation": "1",
+       "_key": "resources.itemsConsumed[0].quantity",
+       "type": "_calculation",
+       "hash": 1485272252048968,
+       "parseNode": {
+        "parseType": "constant",
+        "valueType": "number",
+        "value": 1
+       },
+       "parseError": null,
+       "errors": [],
+       "valueNode": {
+        "parseType": "constant",
+        "valueType": "number",
+        "value": 1
+       },
+       "value": 1
+      }
+     }
+    ],
+    "attributesConsumed": []
+   },
+   "searchable": false,
+   "summary": {
+    "text": "Range (20/60 ft.)",
+    "value": "Range (20/60 ft.)",
+    "hash": 4361636177354786,
+    "inlineCalculations": []
+   },
+   "tags": [
+    "attack",
+    "finesseAttack",
+    "oneHandedAttack",
+    "weaponAttack",
+    "daggerWeapon",
+    "simpleWeapon",
+    "thrownAttack",
+    "offHandAttack",
+    "lightWeapon"
+   ],
+   "target": "singleTarget",
+   "type": "action",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "5gJKrWXboHbscX86Z",
+   "left": 1029,
+   "right": 1034,
+   "libraryNodeId": "PdmBdctk7TcPGiQYr",
+   "insufficientResources": true,
+   "_id": "Qp42pHYRhHENKiAHf"
+  },
+  {
+   "branchType": "hit",
+   "tags": [],
+   "type": "branch",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "Qp42pHYRhHENKiAHf",
+   "left": 1030,
+   "right": 1033,
+   "libraryNodeId": "9AeoejKvx3bHvnzbs",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "hz6vGABcMv4SS5gwd"
+  },
+  {
+   "amount": {
+    "calculation": "1d4",
+    "_key": "amount",
+    "type": "_calculation",
+    "hash": 5702001471546365,
+    "parseNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "parseError": null,
+    "errors": [],
+    "valueNode": {
+     "parseType": "roll",
+     "left": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 1
+     },
+     "right": {
+      "parseType": "constant",
+      "valueType": "number",
+      "value": 4
+     }
+    },
+    "value": "d4"
+   },
+   "damageType": "piercing",
+   "fillSlots": false,
+   "libraryTags": [],
+   "searchable": false,
+   "tags": [
+    "thrownDamage",
+    "damage",
+    "finesseDamage",
+    "oneHandedDamage",
+    "weaponDamage",
+    "D4DamageRoll",
+    "offHandDamage"
+   ],
+   "target": "target",
+   "type": "damage",
+   "root": {
+    "collection": "creatures",
+    "id": "rKXQHswxHph7zbQ4J"
+   },
+   "parentId": "hz6vGABcMv4SS5gwd",
+   "left": 1031,
+   "right": 1032,
+   "libraryNodeId": "2kwbjAvquj9HpQGMr",
+   "deactivatedByAncestor": true,
+   "inactive": true,
+   "_id": "fkaH2hvDTuWGoQBuW"
   },
   {
    "type": "folder",
@@ -25924,6 +25902,15 @@
   },
   "glamourBard": {
    "_propId": "23DniY8AaqSJYw5Jn"
+  },
+  "valueEquipment": {
+   "value": 4
+  },
+  "weaponsEquipped": {
+   "_propId": "9TQ79AqMFruaZ6mpH"
+  },
+  "weightEquipment": {
+   "value": 2
   },
   "_id": "tLyLpQtEucerojHTF"
  }
