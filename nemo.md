@@ -27,3 +27,7 @@ Each sheet opens in DiceCloud, in your browser. "Data" is the raw file.
 - [Oberlin campaign](https://sichanghe.github.io/DiceCloud/open?url=https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e_oberlin.json): 2014 rules, level 1 for now; the campaign starts at level 3 ([data](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e_oberlin.json))
 - [Original](https://sichanghe.github.io/DiceCloud/open?url=https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e.json): 2014 rules, level 5, College of Eloquence ([data](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e.json))
 - [2024 rules](https://sichanghe.github.io/DiceCloud/open?url=https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5.5e.json): level 5, College of Glamour ([data](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5.5e.json))
+
+## Comments
+
+{% include comments.html %}
