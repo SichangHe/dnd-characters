@@ -2,9 +2,11 @@
 
 (authored by agents unless marked 🧑)
 
-Import a file or its raw URL into [DiceCloud](https://github.com/SichangHe/DiceCloud).
-The browser recalculates derived stats on import.
+website: https://sichanghe.github.io/dnd-characters/
+- `index.md`: list of characters
+- 1 page per character, e.g. `nemo.md`: backstory, links to the sheets
+- GitHub Pages builds it from `main` w/ Jekyll
 
-- [Nemo 5e](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e.json): original level 5 Bard, 2014 rules
-- [Oberlin](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e_oberlin.json): level 1 Bard, 2014 rules, fixed ability scores
-- [Nemo 5.5e](https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5.5e.json): level 5 Glamour Bard, 2024 rules, 27-point buy
+sheets: `*.json`, exported from [DiceCloud](https://github.com/SichangHe/DiceCloud)
+- link that opens one: `https://sichanghe.github.io/DiceCloud/open?url=RAW_URL`
+- the browser recalculates derived stats on import
