@@ -5,21 +5,30 @@ redirect_from: /nemo.html
 
 <!-- authored by agents unless marked 🧑 -->
 
-Half-elf bard, they/them. [All characters](./)
+Half-elf bard, he/him. [All characters](./)
 
 ## Backstory
 
-**Looks:** Nemo is about 4 feet 5 inches (135 cm) tall, some 20% smaller than you would expect of a half-elf, disfigured, and missing their right arm. They hide it all under a large robe. On their left hand is a signet ring, so badly damaged that nobody can read the seal.
+<!-- 🧑 -->
 
-**What is known:** Strangers found Nemo some distance from Everguard, and nursed them back to health. It looked like something disastrous had happened to them, something that would have killed any normal person. Somehow, it didn't kill Nemo. Once Nemo could walk, they wandered off. Nemo remembers nothing from before, and has no money, no home and no family that they know of.
+**Backstory and introduction.** One thundering dawn, at a remote village in Padenia, a blinding flash streaked across the sky at enormous speed, crashing into the field. In the massive crater, villagers found, almost dead, a half-elf. A disastrous event must have stoke him—one that would have killed even powerful wizards—but somehow, he had survived.
 
-**What it looks like:** Nemo talks like a negotiator: they answer with questions, listen for what people really want, and never commit without a way out. They speak Elvish and Celestial. Together with the ring, it looks like Nemo was once a diplomat, perhaps for a rich merchant family. Nobody knows for sure, not even Nemo.
+Though survived the half-elf had, he looked much smaller than normal, as if his outer layers had been shaved off. He was completely disfigured: his face unrecognizable; his right arm missing; and, on his left hand, a signet ring so horribly damaged that the seal is unreadable.
 
-**Why Everguard:** The city is still a mess from the disaster, which makes it a good place to hide. It also feels weirdly familiar, though Nemo can't say why. So they stay, and explore it street by street, hoping something brings a memory back.
+It took weeks for kind villagers to nurse the half-elf back to health. Based on his musical knowledge, he was clearly a bard; based on the signet ring, he could have been a diplomat, perhaps for a rich merchant family. But, from the disastrous event, he completely lost memory about his past—not even his name.
 
-**What Nemo wants:** On the one hand, Nemo is curious who they were, and follows every clue. On the other hand, the old life may come back to bite them, so they are careful about who they ask and how much they let on. If someone takes them for somebody important, Nemo plays along.
+Therefore *Nemo* the half-elf bard is, a nobody, with no past. Soon after he could walk again, Nemo quietly left the village—for he feared that whatever nearly killed him might still be out looking for him, and he instinctually looked for a *hideout*.
 
-**For the DM to decide:** Nemo's real name, what happened to them, and whether anyone in the city recognizes them. One idea: several elves had similar accidents and vanished, so people may mistake Nemo for one of them.
+**Goals and play style.** Everguard looked like a perfect hideout for Nemo. He blends in into the messy city in an oversized robe that covers most of his wounded body, looking almost piteous. He found the city weirdly familiar, as he tried to recover his past.
+
+As Nemo explored the city, he exploited his talent as a negotiator to collect information, gain allies, and gradually recover his lost power. Nemo answered with questions, listened for what people really wanted, and never committed without a way out. He used persuasion over fighting, made friends over enemies, and played alone when people took him for some of the several important elves that had similarly disappeared.
+
+On the one hand, Nemo was eager to recover who they had been; on the other hand, he dreaded that his past may come back to bite him. As such, Nemo was careful about who he asked and how much he let on.
+
+**Other stats:**
+
+- Height: 4'5"
+- Languages: Elvish, Celestial
 
 ## Sheet
 
