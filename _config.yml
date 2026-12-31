@@ -1,3 +1,4 @@
 title: D&D characters
 theme: jekyll-theme-primer
 exclude: [README.md]
+plugins: [jekyll-redirect-from]
