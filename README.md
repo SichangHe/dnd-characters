@@ -11,6 +11,6 @@ website: https://sichanghe.github.io/dnd-characters/
     - matched by page title: renaming a page loses its comments
 - GitHub Pages builds it from `main` w/ Jekyll
 
-sheets: `*.json`, exported from [DiceCloud](https://github.com/SichangHe/DiceCloud)
-- link that opens one: `https://sichanghe.github.io/DiceCloud/open?url=RAW_URL`
+sheets: `*.json`, exported from [DiceCloudOnline](https://github.com/SichangHe/DiceCloudOnline)
+- link that opens one: `https://sichanghe.github.io/DiceCloudOnline/open?url=RAW_URL`
 - the browser recalculates derived stats on import

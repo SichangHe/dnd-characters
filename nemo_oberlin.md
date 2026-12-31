@@ -26,7 +26,7 @@ On the one hand, Nemo was eager to recover who they had been; on the other hand,
 - Height: 4'5"
 - Languages: Elvish, Celestial
 
-[Data Sheet](https://sichanghe.github.io/DiceCloud/open?url=https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e_oberlin.json) (DiceCloudOnline)
+[Data Sheet](https://sichanghe.github.io/DiceCloudOnline/open?url=https://raw.githubusercontent.com/SichangHe/dnd-characters/main/nemo_5e_oberlin.json) (DiceCloudOnline)
 
 ## Comments
 
